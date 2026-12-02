@@ -1281,3 +1281,20 @@ number, which the ZL transcription carries.
   matches could not be scored (no fragment number or no label).
 
 [Report](experiments/label-cribs-v2/REPORT.md). Reserved pages not read.
+
+## 2026-12-02: Blind test of the copying family on the reserved pages
+
+The user decided to spend the reserved pages. Round three's family was scored unchanged, with
+simulations redrawn in the reserved shapes and gates applied per block.
+
+- Predictions committed `f51dba8`, frozen `9c75849`.
+- Control: herbal A (653 tokens) fails gate one (Naibbe named 85%); balneological B (973 tokens)
+  fails gate one (copying named 89.5%); stars B (2,818 tokens) passes. Only stars B was scored.
+- Reserved stars B, once: copying, 16.2 against a limit of 35.4; natural, Naibbe and grille 11–24
+  times further; all twelve features inside the family's range.
+- Predictions: 1 and 2 (herbal A, balneological B called copying) not tested; 3 holds; 4 fails,
+  the shuffled block is called grille rather than none.
+- Six stars B reserved pages are spent. Herbal A and balneological B reserved pages had only
+  their line lengths read. Eleven reserved pages are unread.
+
+[Report](experiments/mechanism-tournament-v4/REPORT.md).

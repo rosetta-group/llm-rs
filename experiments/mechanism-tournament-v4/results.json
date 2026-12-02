@@ -1,0 +1,712 @@
+{
+ "gates": {
+  "blocks": {
+   "herbal_A": {
+    "held_out_accuracy": false,
+    "left_out_mechanism_rejected": true,
+    "passed": false
+   },
+   "stars_B": {
+    "held_out_accuracy": true,
+    "left_out_mechanism_rejected": true,
+    "passed": true
+   },
+   "balneological_B": {
+    "held_out_accuracy": false,
+    "left_out_mechanism_rejected": true,
+    "passed": false
+   }
+  },
+  "published_samples_named": true,
+  "passed": true
+ },
+ "reserved_pages_used": true,
+ "blocks": {
+  "herbal_A": {
+   "scored": false,
+   "reason": "control gates failed for this shape"
+  },
+  "stars_B": {
+   "manuscript": {
+    "tokens": 2818,
+    "nearest": "copying",
+    "call": "copying",
+    "distance": {
+     "natural": 392.59,
+     "naibbe": 255.23,
+     "copying": 16.18,
+     "grille": 171.54
+    },
+    "limit": 35.4,
+    "features": {
+     "order": {
+      "value": 0.0362,
+      "natural": {
+       "z": -1.69,
+       "low": 0.1313,
+       "high": 1.4271,
+       "inside": false
+      },
+      "naibbe": {
+       "z": -0.17,
+       "low": -0.0019,
+       "high": 0.1193,
+       "inside": true
+      },
+      "copying": {
+       "z": 0.36,
+       "low": -0.0297,
+       "high": 0.1483,
+       "inside": true
+      },
+      "grille": {
+       "z": 2.0,
+       "low": -0.0175,
+       "high": 0.0387,
+       "inside": true
+      }
+     },
+     "copy_adjacent": {
+      "value": 0.2427,
+      "natural": {
+       "z": 4.96,
+       "low": 0.0424,
+       "high": 0.1487,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 1.56,
+       "low": 0.0501,
+       "high": 0.2706,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.46,
+       "low": 0.108,
+       "high": 0.6937,
+       "inside": true
+      },
+      "grille": {
+       "z": 2.52,
+       "low": 0.0639,
+       "high": 0.2334,
+       "inside": false
+      }
+     },
+     "copy_page": {
+      "value": 0.2176,
+      "natural": {
+       "z": 6.39,
+       "low": 0.0402,
+       "high": 0.1179,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 1.1,
+       "low": 0.0538,
+       "high": 0.2809,
+       "inside": true
+      },
+      "copying": {
+       "z": 0.47,
+       "low": 0.0457,
+       "high": 0.5307,
+       "inside": true
+      },
+      "grille": {
+       "z": 1.87,
+       "low": 0.0623,
+       "high": 0.2354,
+       "inside": true
+      }
+     },
+     "copy_other": {
+      "value": 0.1573,
+      "natural": {
+       "z": 3.91,
+       "low": 0.0329,
+       "high": 0.1051,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 0.26,
+       "low": 0.0529,
+       "high": 0.281,
+       "inside": true
+      },
+      "copying": {
+       "z": 0.24,
+       "low": 0.0245,
+       "high": 0.4883,
+       "inside": true
+      },
+      "grille": {
+       "z": 0.54,
+       "low": 0.0631,
+       "high": 0.2297,
+       "inside": true
+      }
+     },
+     "page_vocabulary": {
+      "value": 0.2254,
+      "natural": {
+       "z": -0.72,
+       "low": 0.0659,
+       "high": 0.9094,
+       "inside": true
+      },
+      "naibbe": {
+       "z": 6.41,
+       "low": -0.0621,
+       "high": 0.0818,
+       "inside": false
+      },
+      "copying": {
+       "z": -0.91,
+       "low": 0.1306,
+       "high": 2.9688,
+       "inside": true
+      },
+      "grille": {
+       "z": 7.25,
+       "low": -0.0811,
+       "high": 0.0449,
+       "inside": false
+      }
+     },
+     "near_hapax": {
+      "value": 0.1004,
+      "natural": {
+       "z": 9.86,
+       "low": 0.0092,
+       "high": 0.0396,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 3.58,
+       "low": 0.0422,
+       "high": 0.0802,
+       "inside": false
+      },
+      "copying": {
+       "z": 0.91,
+       "low": 0.0326,
+       "high": 0.1129,
+       "inside": true
+      },
+      "grille": {
+       "z": 1.1,
+       "low": 0.0617,
+       "high": 0.1121,
+       "inside": true
+      }
+     },
+     "hapax_types": {
+      "value": 0.7227,
+      "natural": {
+       "z": 0.37,
+       "low": 0.54,
+       "high": 0.8533,
+       "inside": true
+      },
+      "naibbe": {
+       "z": -1.69,
+       "low": 0.7104,
+       "high": 0.8125,
+       "inside": true
+      },
+      "copying": {
+       "z": 1.22,
+       "low": 0.4049,
+       "high": 0.7714,
+       "inside": true
+      },
+      "grille": {
+       "z": 2.17,
+       "low": 0.5608,
+       "high": 0.7187,
+       "inside": false
+      }
+     },
+     "length_adjacency": {
+      "value": 0.1504,
+      "natural": {
+       "z": 3.61,
+       "low": -0.2374,
+       "high": 0.0068,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 7.4,
+       "low": -0.0676,
+       "high": 0.0215,
+       "inside": false
+      },
+      "copying": {
+       "z": 2.02,
+       "low": -0.0265,
+       "high": 0.1861,
+       "inside": true
+      },
+      "grille": {
+       "z": 5.78,
+       "low": -0.0545,
+       "high": 0.0515,
+       "inside": false
+      }
+     },
+     "type_token": {
+      "value": 0.4056,
+      "natural": {
+       "z": 0.19,
+       "low": 0.2686,
+       "high": 0.5468,
+       "inside": true
+      },
+      "naibbe": {
+       "z": -0.66,
+       "low": 0.2718,
+       "high": 0.6342,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.08,
+       "low": 0.143,
+       "high": 0.6998,
+       "inside": true
+      },
+      "grille": {
+       "z": -0.28,
+       "low": 0.2935,
+       "high": 0.5673,
+       "inside": true
+      }
+     },
+     "repeat": {
+      "value": 0.0119,
+      "natural": {
+       "z": 17.11,
+       "low": 0.0,
+       "high": 0.0024,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 5.7,
+       "low": 0.0,
+       "high": 0.0065,
+       "inside": false
+      },
+      "copying": {
+       "z": -0.32,
+       "low": 0.0012,
+       "high": 0.1065,
+       "inside": true
+      },
+      "grille": {
+       "z": 3.62,
+       "low": 0.0006,
+       "high": 0.0091,
+       "inside": false
+      }
+     },
+     "line_first": {
+      "value": 0.2181,
+      "natural": {
+       "z": 4.93,
+       "low": -0.1975,
+       "high": 0.0397,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 5.63,
+       "low": -0.1259,
+       "high": 0.0559,
+       "inside": false
+      },
+      "copying": {
+       "z": 1.06,
+       "low": -0.2414,
+       "high": 0.5492,
+       "inside": true
+      },
+      "grille": {
+       "z": 5.76,
+       "low": -0.2,
+       "high": 0.0138,
+       "inside": false
+      }
+     },
+     "line_last": {
+      "value": 0.1341,
+      "natural": {
+       "z": 3.32,
+       "low": -0.1985,
+       "high": 0.0412,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 3.67,
+       "low": -0.1408,
+       "high": 0.0414,
+       "inside": false
+      },
+      "copying": {
+       "z": 0.69,
+       "low": -0.2292,
+       "high": 0.5833,
+       "inside": true
+      },
+      "grille": {
+       "z": 4.55,
+       "low": -0.1906,
+       "high": 0.0137,
+       "inside": false
+      }
+     }
+    }
+   },
+   "shuffled": {
+    "tokens": 2818,
+    "nearest": "grille",
+    "call": "grille",
+    "distance": {
+     "natural": 135.14,
+     "naibbe": 53.85,
+     "copying": 5.18,
+     "grille": 17.68
+    },
+    "limit": 24.37,
+    "features": {
+     "order": {
+      "value": -0.0225,
+      "natural": {
+       "z": -1.87,
+       "low": 0.1313,
+       "high": 1.4271,
+       "inside": false
+      },
+      "naibbe": {
+       "z": -1.98,
+       "low": -0.0019,
+       "high": 0.1193,
+       "inside": false
+      },
+      "copying": {
+       "z": -0.83,
+       "low": -0.0297,
+       "high": 0.1483,
+       "inside": true
+      },
+      "grille": {
+       "z": -2.04,
+       "low": -0.0175,
+       "high": 0.0387,
+       "inside": false
+      }
+     },
+     "copy_adjacent": {
+      "value": 0.1952,
+      "natural": {
+       "z": 3.26,
+       "low": 0.0424,
+       "high": 0.1487,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 0.86,
+       "low": 0.0501,
+       "high": 0.2706,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.77,
+       "low": 0.108,
+       "high": 0.6937,
+       "inside": true
+      },
+      "grille": {
+       "z": 1.45,
+       "low": 0.0639,
+       "high": 0.2334,
+       "inside": true
+      }
+     },
+     "copy_page": {
+      "value": 0.1835,
+      "natural": {
+       "z": 4.75,
+       "low": 0.0402,
+       "high": 0.1179,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 0.61,
+       "low": 0.0538,
+       "high": 0.2809,
+       "inside": true
+      },
+      "copying": {
+       "z": 0.2,
+       "low": 0.0457,
+       "high": 0.5307,
+       "inside": true
+      },
+      "grille": {
+       "z": 1.1,
+       "low": 0.0623,
+       "high": 0.2354,
+       "inside": true
+      }
+     },
+     "copy_other": {
+      "value": 0.1886,
+      "natural": {
+       "z": 5.35,
+       "low": 0.0329,
+       "high": 0.1051,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 0.72,
+       "low": 0.0529,
+       "high": 0.281,
+       "inside": true
+      },
+      "copying": {
+       "z": 0.5,
+       "low": 0.0245,
+       "high": 0.4883,
+       "inside": true
+      },
+      "grille": {
+       "z": 1.25,
+       "low": 0.0631,
+       "high": 0.2297,
+       "inside": true
+      }
+     },
+     "page_vocabulary": {
+      "value": -0.0012,
+      "natural": {
+       "z": -1.58,
+       "low": 0.0659,
+       "high": 0.9094,
+       "inside": false
+      },
+      "naibbe": {
+       "z": -0.2,
+       "low": -0.0621,
+       "high": 0.0818,
+       "inside": true
+      },
+      "copying": {
+       "z": -1.19,
+       "low": 0.1306,
+       "high": 2.9688,
+       "inside": false
+      },
+      "grille": {
+       "z": 0.56,
+       "low": -0.0811,
+       "high": 0.0449,
+       "inside": true
+      }
+     },
+     "near_hapax": {
+      "value": 0.1004,
+      "natural": {
+       "z": 9.86,
+       "low": 0.0092,
+       "high": 0.0396,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 3.58,
+       "low": 0.0422,
+       "high": 0.0802,
+       "inside": false
+      },
+      "copying": {
+       "z": 0.91,
+       "low": 0.0326,
+       "high": 0.1129,
+       "inside": true
+      },
+      "grille": {
+       "z": 1.1,
+       "low": 0.0617,
+       "high": 0.1121,
+       "inside": true
+      }
+     },
+     "hapax_types": {
+      "value": 0.7227,
+      "natural": {
+       "z": 0.37,
+       "low": 0.54,
+       "high": 0.8533,
+       "inside": true
+      },
+      "naibbe": {
+       "z": -1.69,
+       "low": 0.7104,
+       "high": 0.8125,
+       "inside": true
+      },
+      "copying": {
+       "z": 1.22,
+       "low": 0.4049,
+       "high": 0.7714,
+       "inside": true
+      },
+      "grille": {
+       "z": 2.17,
+       "low": 0.5608,
+       "high": 0.7187,
+       "inside": false
+      }
+     },
+     "length_adjacency": {
+      "value": 0.0078,
+      "natural": {
+       "z": 1.59,
+       "low": -0.2374,
+       "high": 0.0068,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 1.36,
+       "low": -0.0676,
+       "high": 0.0215,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.57,
+       "low": -0.0265,
+       "high": 0.1861,
+       "inside": true
+      },
+      "grille": {
+       "z": 0.35,
+       "low": -0.0545,
+       "high": 0.0515,
+       "inside": true
+      }
+     },
+     "type_token": {
+      "value": 0.4056,
+      "natural": {
+       "z": 0.19,
+       "low": 0.2686,
+       "high": 0.5468,
+       "inside": true
+      },
+      "naibbe": {
+       "z": -0.66,
+       "low": 0.2718,
+       "high": 0.6342,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.08,
+       "low": 0.143,
+       "high": 0.6998,
+       "inside": true
+      },
+      "grille": {
+       "z": -0.28,
+       "low": 0.2935,
+       "high": 0.5673,
+       "inside": true
+      }
+     },
+     "repeat": {
+      "value": 0.0051,
+      "natural": {
+       "z": 6.84,
+       "low": 0.0,
+       "high": 0.0024,
+       "inside": false
+      },
+      "naibbe": {
+       "z": 1.81,
+       "low": 0.0,
+       "high": 0.0065,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.54,
+       "low": 0.0012,
+       "high": 0.1065,
+       "inside": true
+      },
+      "grille": {
+       "z": 0.66,
+       "low": 0.0006,
+       "high": 0.0091,
+       "inside": true
+      }
+     },
+     "line_first": {
+      "value": -0.0743,
+      "natural": {
+       "z": 0.14,
+       "low": -0.1975,
+       "high": 0.0397,
+       "inside": true
+      },
+      "naibbe": {
+       "z": -0.62,
+       "low": -0.1259,
+       "high": 0.0559,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.3,
+       "low": -0.2414,
+       "high": 0.5492,
+       "inside": true
+      },
+      "grille": {
+       "z": 0.28,
+       "low": -0.2,
+       "high": 0.0138,
+       "inside": true
+      }
+     },
+     "line_last": {
+      "value": -0.0787,
+      "natural": {
+       "z": -0.03,
+       "low": -0.1985,
+       "high": 0.0412,
+       "inside": true
+      },
+      "naibbe": {
+       "z": -0.53,
+       "low": -0.1408,
+       "high": 0.0414,
+       "inside": true
+      },
+      "copying": {
+       "z": -0.34,
+       "low": -0.2292,
+       "high": 0.5833,
+       "inside": true
+      },
+      "grille": {
+       "z": 0.21,
+       "low": -0.1906,
+       "high": 0.0137,
+       "inside": true
+      }
+     }
+    }
+   }
+  },
+  "balneological_B": {
+   "scored": false,
+   "reason": "control gates failed for this shape"
+  }
+ }
+}
