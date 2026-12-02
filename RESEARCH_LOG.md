@@ -1237,3 +1237,20 @@ with a "none of these" answer, simulations poured into each block's exact page a
   so its call reads "self-citation or an unmodelled process".
 
 [Report](experiments/mechanism-tournament-v2/REPORT.md). Reserved pages not read; recovery gate unchanged.
+
+## 2026-12-02: Mechanism tournament round three, a wider copying family
+
+Round two's two gaps (weak page reuse, line-edge effects in Currier B) were tested with one wider
+copying generator: copy from anywhere earlier with probability up to 0.95, and optional marks on
+the first and last word of a line. Line-position gains entered the decision (twelve features).
+
+- Frozen `1b9e077`; all three control gates passed (95–99% accuracy; left-out natural and copying
+  rejected 100%; Timm and Naibbe samples named).
+- Manuscript, once: herbal A copying (13.9 against a limit of 38.4), balneological B copying
+  (32.9 against 40.6), stars B none (38.8 against 37.2; length adjacency 0.202 against 0.195).
+  Shuffled blocks all none. Natural, Naibbe and grille 13–36 times further.
+- Page vocabulary sits at the 2nd–3rd percentile of the family in all three blocks.
+- The generator was built after seeing the values, so this shows sufficiency, not a blind
+  prediction. The reserved pages are the only blind text left.
+
+[Report](experiments/mechanism-tournament-v3/REPORT.md).

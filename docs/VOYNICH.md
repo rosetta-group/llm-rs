@@ -526,7 +526,7 @@ about other mechanisms, other languages, heavier pairing, or meaning.
 | Historical spelling model, retry | v4 missed by 0.05 points; needs a new author and its own protocol | minutes |
 | Human review of the 50 suspect loci and the image pilot | needs a human eye | reviewer time |
 | Language screen on non-reserved pages | run once, 2026-09-30: no decision; three blocks over the work limit, one unreadable; the manuscript scores like its own shuffle ([report](../experiments/voynich-language-screen/REPORT.md)) | a second run needs a higher work limit and a coverage-tolerant rule, both re-confirmed first; not planned |
-| Which process fits the text | [mechanism tournament](../experiments/mechanism-tournament-v2/REPORT.md), 2026-12-02: natural language, Naibbe and grille far from every non-reserved block; copy-and-alter nearest, passes only herbal A at the limit; B blocks fit nothing; page vocabulary and line-edge effects are the gaps | a copy-and-alter variant with a shared word pool and line-edge rules |
+| Which process fits the text | [mechanism tournament](../experiments/mechanism-tournament-v2/REPORT.md), 2026-12-02: natural language, Naibbe and grille far from every non-reserved block; copy-and-alter nearest, passes only herbal A at the limit; B blocks fit nothing; page vocabulary and line-edge effects are the gaps | done in [round three](../experiments/mechanism-tournament-v3/REPORT.md): two of three blocks called copying, stars B misses narrowly; post hoc fit; a blind test would need the reserved pages |
 | Voynich mechanism test on the reserved pages | still gated: no sealed case has met 1% / 10% | a deliberate decision |
 
 ---
