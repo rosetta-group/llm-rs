@@ -1254,3 +1254,16 @@ the first and last word of a line. Line-position gains entered the decision (twe
   prediction. The reserved pages are the only blind text left.
 
 [Report](experiments/mechanism-tournament-v3/REPORT.md).
+
+## 2026-12-02: Label cribs, three usable pairs, no link found
+
+Tested whether the label beside a small pharmaceutical plant recurs on the herbal page drawing the
+same plant, using Stolfi's repeated-plant list (downloaded with approval).
+
+- Protocol committed `7d83fea` before scoring. Of nine good matches, four plants have no label
+  and two herbal pages are reserved; three were scored, plus two poor matches as secondary.
+- Result, once: 0 exact hits and 0 near hits in the three good pairs. The three labels appear on
+  no herbal A page. Secondary: 2 near hits in 5, p = 0.25.
+- Recorded as "no link found". Three pairs cannot rule a link out.
+
+[Report](experiments/label-cribs/REPORT.md). Reserved pages not read.

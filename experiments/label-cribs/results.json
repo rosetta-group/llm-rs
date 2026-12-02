@@ -1,0 +1,111 @@
+{
+  "pairs": [
+    {
+      "herbal": "f18v",
+      "label_locus": "f102r2.21",
+      "grade": "good",
+      "position": "3:1",
+      "label": "koldarod",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "herbal": "f23r",
+      "label_locus": "f102r2.22",
+      "grade": "good",
+      "position": "3:2",
+      "label": "odalydary",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "herbal": "f19r",
+      "label_locus": "f102v1.18",
+      "grade": "good",
+      "position": "2:3",
+      "label": "opchdard",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "herbal": "f51r",
+      "label_locus": "f99r.33",
+      "grade": "poor",
+      "position": "3:1",
+      "label": "okos",
+      "exact": false,
+      "near": true,
+      "exact_chance": 0.023529411764705882,
+      "near_chance": 0.38823529411764707
+    },
+    {
+      "herbal": "f90v1",
+      "label_locus": "f99v.27",
+      "grade": "poor",
+      "position": "3:2",
+      "label": "otal",
+      "exact": false,
+      "near": true,
+      "exact_chance": 0.10588235294117647,
+      "near_chance": 0.5882352941176471
+    }
+  ],
+  "unusable": [
+    [
+      "f1v",
+      "f102r1 3:2",
+      "plant has no label"
+    ],
+    [
+      "f37v",
+      "f102r1 3:1",
+      "plant has no label"
+    ],
+    [
+      "f32v",
+      "f102r2 1:2",
+      "plant has no label"
+    ],
+    [
+      "f47v",
+      "f102r2 1:1",
+      "plant has no label"
+    ],
+    [
+      "f48r",
+      "f89v3 3:4",
+      "herbal page is reserved"
+    ],
+    [
+      "f48v",
+      "f89v3 1:5",
+      "herbal page is reserved"
+    ]
+  ],
+  "good_exact": {
+    "pairs": 3,
+    "hits": 0,
+    "p": 1.0000000000000002
+  },
+  "good_near": {
+    "pairs": 3,
+    "hits": 0,
+    "p": 1.0000000000000002
+  },
+  "all_exact": {
+    "pairs": 5,
+    "hits": 0,
+    "p": 1.0000000000000002
+  },
+  "all_near": {
+    "pairs": 5,
+    "hits": 2,
+    "p": 0.24660569395368698
+  }
+}
