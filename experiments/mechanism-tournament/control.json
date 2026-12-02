@@ -1,0 +1,880 @@
+{
+ "shapes": {
+  "timm_development": {
+   "accuracy": {
+    "natural": 0.835,
+    "naibbe": 0.97,
+    "self_citation": 0.925,
+    "grille": 0.955
+   },
+   "left_out": {
+    "natural": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "naibbe": {
+     "none": 0.515,
+     "mistaken_for": {
+      "self_citation": 0.4,
+      "grille": 0.085
+     }
+    },
+    "self_citation": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "grille": {
+     "none": 0.33,
+     "mistaken_for": {
+      "naibbe": 0.075,
+      "self_citation": 0.595
+     }
+    }
+   }
+  },
+  "timm_control": {
+   "accuracy": {
+    "natural": 0.86,
+    "naibbe": 0.96,
+    "self_citation": 0.94,
+    "grille": 0.98
+   },
+   "left_out": {
+    "natural": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "naibbe": {
+     "none": 0.47,
+     "mistaken_for": {
+      "self_citation": 0.395,
+      "grille": 0.135
+     }
+    },
+    "self_citation": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "grille": {
+     "none": 0.35,
+     "mistaken_for": {
+      "naibbe": 0.045,
+      "self_citation": 0.605
+     }
+    }
+   }
+  },
+  "naibbe_reference": {
+   "accuracy": {
+    "natural": 0.87,
+    "naibbe": 0.975,
+    "self_citation": 0.955,
+    "grille": 0.96
+   },
+   "left_out": {
+    "natural": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "naibbe": {
+     "none": 0.445,
+     "mistaken_for": {
+      "self_citation": 0.525,
+      "grille": 0.03
+     }
+    },
+    "self_citation": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "grille": {
+     "none": 0.44,
+     "mistaken_for": {
+      "naibbe": 0.045,
+      "self_citation": 0.515
+     }
+    }
+   }
+  },
+  "herbal_A": {
+   "accuracy": {
+    "natural": 0.845,
+    "naibbe": 0.95,
+    "self_citation": 0.94,
+    "grille": 0.96
+   },
+   "left_out": {
+    "natural": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "naibbe": {
+     "none": 0.54,
+     "mistaken_for": {
+      "self_citation": 0.315,
+      "grille": 0.145
+     }
+    },
+    "self_citation": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "grille": {
+     "none": 0.47,
+     "mistaken_for": {
+      "naibbe": 0.06,
+      "self_citation": 0.47
+     }
+    }
+   }
+  },
+  "stars_B": {
+   "accuracy": {
+    "natural": 0.9,
+    "naibbe": 0.975,
+    "self_citation": 0.915,
+    "grille": 0.96
+   },
+   "left_out": {
+    "natural": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "naibbe": {
+     "none": 0.685,
+     "mistaken_for": {
+      "self_citation": 0.26,
+      "grille": 0.055
+     }
+    },
+    "self_citation": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "grille": {
+     "none": 0.36,
+     "mistaken_for": {
+      "naibbe": 0.125,
+      "self_citation": 0.515
+     }
+    }
+   }
+  },
+  "balneological_B": {
+   "accuracy": {
+    "natural": 0.835,
+    "naibbe": 0.955,
+    "self_citation": 0.935,
+    "grille": 0.955
+   },
+   "left_out": {
+    "natural": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "naibbe": {
+     "none": 0.485,
+     "mistaken_for": {
+      "self_citation": 0.395,
+      "grille": 0.12
+     }
+    },
+    "self_citation": {
+     "none": 1.0,
+     "mistaken_for": {}
+    },
+    "grille": {
+     "none": 0.35,
+     "mistaken_for": {
+      "naibbe": 0.05,
+      "self_citation": 0.6
+     }
+    }
+   }
+  }
+ },
+ "published": {
+  "timm_control": {
+   "tokens": 5056,
+   "nearest": "self_citation",
+   "call": "self_citation",
+   "distance": {
+    "natural": 496.32,
+    "naibbe": 4397.49,
+    "self_citation": 16.02,
+    "grille": 5167.83
+   },
+   "limit": 24.44,
+   "features": {
+    "order": {
+     "value": 0.1292,
+     "natural": {
+      "z": -1.6,
+      "low": 0.192,
+      "high": 1.4392,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 1.94,
+      "low": 0.0084,
+      "high": 0.1416,
+      "inside": true
+     },
+     "self_citation": {
+      "z": 1.77,
+      "low": -0.0163,
+      "high": 0.1865,
+      "inside": true
+     },
+     "grille": {
+      "z": 8.8,
+      "low": -0.0105,
+      "high": 0.045,
+      "inside": false
+     }
+    },
+    "copy_adjacent": {
+     "value": 0.3295,
+     "natural": {
+      "z": 8.63,
+      "low": 0.0387,
+      "high": 0.1428,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 3.14,
+      "low": 0.0505,
+      "high": 0.261,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.27,
+      "low": 0.1331,
+      "high": 0.6829,
+      "inside": true
+     },
+     "grille": {
+      "z": 4.76,
+      "low": 0.06,
+      "high": 0.2218,
+      "inside": false
+     }
+    },
+    "copy_page": {
+     "value": 0.2847,
+     "natural": {
+      "z": 10.25,
+      "low": 0.0359,
+      "high": 0.1122,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 2.37,
+      "low": 0.0504,
+      "high": 0.2657,
+      "inside": false
+     },
+     "self_citation": {
+      "z": 1.5,
+      "low": 0.0491,
+      "high": 0.4045,
+      "inside": true
+     },
+     "grille": {
+      "z": 3.82,
+      "low": 0.0599,
+      "high": 0.2191,
+      "inside": false
+     }
+    },
+    "copy_other": {
+     "value": 0.1713,
+     "natural": {
+      "z": 5.89,
+      "low": 0.0296,
+      "high": 0.0908,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 0.64,
+      "low": 0.0496,
+      "high": 0.2631,
+      "inside": true
+     },
+     "self_citation": {
+      "z": 1.44,
+      "low": 0.0161,
+      "high": 0.2756,
+      "inside": true
+     },
+     "grille": {
+      "z": 1.11,
+      "low": 0.0591,
+      "high": 0.2173,
+      "inside": true
+     }
+    },
+    "page_vocabulary": {
+     "value": 1.2194,
+     "natural": {
+      "z": 4.72,
+      "low": 0.0915,
+      "high": 0.706,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 64.04,
+      "low": -0.0304,
+      "high": 0.0486,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.54,
+      "low": 0.5148,
+      "high": 4.3273,
+      "inside": true
+     },
+     "grille": {
+      "z": 69.42,
+      "low": -0.0465,
+      "high": 0.0214,
+      "inside": false
+     }
+    },
+    "near_hapax": {
+     "value": 0.0625,
+     "natural": {
+      "z": 7.16,
+      "low": 0.0095,
+      "high": 0.036,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 0.06,
+      "low": 0.0359,
+      "high": 0.0869,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.79,
+      "low": 0.0304,
+      "high": 0.1014,
+      "inside": true
+     },
+     "grille": {
+      "z": -1.34,
+      "low": 0.0551,
+      "high": 0.1064,
+      "inside": true
+     }
+    },
+    "hapax_types": {
+     "value": 0.5938,
+     "natural": {
+      "z": -0.61,
+      "low": 0.5296,
+      "high": 0.8368,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -2.99,
+      "low": 0.6417,
+      "high": 0.8072,
+      "inside": false
+     },
+     "self_citation": {
+      "z": 0.32,
+      "low": 0.3725,
+      "high": 0.7569,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.16,
+      "low": 0.5102,
+      "high": 0.6557,
+      "inside": true
+     }
+    },
+    "length_adjacency": {
+     "value": -0.0105,
+     "natural": {
+      "z": 1.4,
+      "low": -0.2417,
+      "high": -0.0026,
+      "inside": true
+     },
+     "naibbe": {
+      "z": 0.8,
+      "low": -0.061,
+      "high": 0.0074,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -1.15,
+      "low": -0.0045,
+      "high": 0.2518,
+      "inside": false
+     },
+     "grille": {
+      "z": -0.38,
+      "low": -0.0512,
+      "high": 0.042,
+      "inside": true
+     }
+    },
+    "type_token": {
+     "value": 0.2868,
+     "natural": {
+      "z": -0.49,
+      "low": 0.2155,
+      "high": 0.5013,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -1.4,
+      "low": 0.2399,
+      "high": 0.5483,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.74,
+      "low": 0.1398,
+      "high": 0.6499,
+      "inside": true
+     },
+     "grille": {
+      "z": -0.87,
+      "low": 0.223,
+      "high": 0.4659,
+      "inside": true
+     }
+    },
+    "repeat": {
+     "value": 0.0107,
+     "natural": {
+      "z": 17.21,
+      "low": 0.0,
+      "high": 0.0021,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 5.27,
+      "low": 0.0002,
+      "high": 0.0065,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.44,
+      "low": 0.0021,
+      "high": 0.1104,
+      "inside": true
+     },
+     "grille": {
+      "z": 3.36,
+      "low": 0.0007,
+      "high": 0.0088,
+      "inside": false
+     }
+    },
+    "line_first": {
+     "value": -0.1119,
+     "natural": {
+      "z": -0.43,
+      "low": -0.1865,
+      "high": 0.0203,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -1.38,
+      "low": -0.1392,
+      "high": 0.0137,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.93,
+      "low": -0.1863,
+      "high": 0.2222,
+      "inside": true
+     },
+     "grille": {
+      "z": -0.02,
+      "low": -0.1857,
+      "high": -0.0292,
+      "inside": true
+     }
+    },
+    "line_last": {
+     "value": 0.6692,
+     "natural": {
+      "z": 14.11,
+      "low": -0.1929,
+      "high": 0.0172,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 18.32,
+      "low": -0.1422,
+      "high": 0.0208,
+      "inside": false
+     },
+     "self_citation": {
+      "z": 7.78,
+      "low": -0.1874,
+      "high": 0.1582,
+      "inside": false
+     },
+     "grille": {
+      "z": 18.39,
+      "low": -0.1831,
+      "high": -0.0245,
+      "inside": false
+     }
+    }
+   }
+  },
+  "naibbe_reference": {
+   "tokens": 20347,
+   "nearest": "naibbe",
+   "call": "naibbe",
+   "distance": {
+    "natural": 101.91,
+    "naibbe": 12.58,
+    "self_citation": 10.75,
+    "grille": 67.53
+   },
+   "limit": 13.78,
+   "features": {
+    "order": {
+     "value": 0.0822,
+     "natural": {
+      "z": -2.4,
+      "low": 0.3709,
+      "high": 1.5453,
+      "inside": false
+     },
+     "naibbe": {
+      "z": -0.46,
+      "low": 0.0299,
+      "high": 0.2325,
+      "inside": true
+     },
+     "self_citation": {
+      "z": 0.63,
+      "low": -0.0059,
+      "high": 0.235,
+      "inside": true
+     },
+     "grille": {
+      "z": 3.02,
+      "low": 0.0051,
+      "high": 0.0704,
+      "inside": false
+     }
+    },
+    "copy_adjacent": {
+     "value": 0.1548,
+     "natural": {
+      "z": 1.76,
+      "low": 0.0473,
+      "high": 0.1559,
+      "inside": true
+     },
+     "naibbe": {
+      "z": 0.17,
+      "low": 0.0575,
+      "high": 0.2828,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -1.44,
+      "low": 0.1258,
+      "high": 0.671,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.38,
+      "low": 0.065,
+      "high": 0.2397,
+      "inside": true
+     }
+    },
+    "copy_page": {
+     "value": 0.1578,
+     "natural": {
+      "z": 3.57,
+      "low": 0.0438,
+      "high": 0.1175,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 0.18,
+      "low": 0.0574,
+      "high": 0.2897,
+      "inside": true
+     },
+     "self_citation": {
+      "z": 0.38,
+      "low": 0.0455,
+      "high": 0.3501,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.45,
+      "low": 0.0695,
+      "high": 0.2385,
+      "inside": true
+     }
+    },
+    "copy_other": {
+     "value": 0.1524,
+     "natural": {
+      "z": 4.43,
+      "low": 0.033,
+      "high": 0.0971,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 0.11,
+      "low": 0.0581,
+      "high": 0.2895,
+      "inside": true
+     },
+     "self_citation": {
+      "z": 1.76,
+      "low": 0.0139,
+      "high": 0.1999,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.3,
+      "low": 0.0705,
+      "high": 0.2421,
+      "inside": true
+     }
+    },
+    "page_vocabulary": {
+     "value": 0.0332,
+     "natural": {
+      "z": -2.06,
+      "low": 0.1091,
+      "high": 0.7168,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 3.02,
+      "low": -0.0095,
+      "high": 0.0273,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -1.74,
+      "low": 0.4736,
+      "high": 4.4713,
+      "inside": false
+     },
+     "grille": {
+      "z": 5.84,
+      "low": -0.022,
+      "high": 0.0046,
+      "inside": false
+     }
+    },
+    "near_hapax": {
+     "value": 0.056,
+     "natural": {
+      "z": 7.79,
+      "low": 0.0078,
+      "high": 0.0297,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 0.12,
+      "low": 0.0286,
+      "high": 0.0784,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.88,
+      "low": 0.0268,
+      "high": 0.1081,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.68,
+      "low": 0.0283,
+      "high": 0.0736,
+      "inside": true
+     }
+    },
+    "hapax_types": {
+     "value": 0.4956,
+     "natural": {
+      "z": -1.16,
+      "low": 0.4794,
+      "high": 0.7811,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -1.25,
+      "low": 0.4508,
+      "high": 0.7237,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.32,
+      "low": 0.3462,
+      "high": 0.727,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.97,
+      "low": 0.39,
+      "high": 0.5214,
+      "inside": true
+     }
+    },
+    "length_adjacency": {
+     "value": -0.0246,
+     "natural": {
+      "z": 1.19,
+      "low": -0.2231,
+      "high": -0.0153,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -0.05,
+      "low": -0.0526,
+      "high": -0.0021,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -1.35,
+      "low": 0.0015,
+      "high": 0.2247,
+      "inside": false
+     },
+     "grille": {
+      "z": -1.2,
+      "low": -0.0354,
+      "high": 0.0349,
+      "inside": true
+     }
+    },
+    "type_token": {
+     "value": 0.2277,
+     "natural": {
+      "z": -0.07,
+      "low": 0.1354,
+      "high": 0.3873,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -0.57,
+      "low": 0.1589,
+      "high": 0.3376,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.75,
+      "low": 0.1079,
+      "high": 0.5557,
+      "inside": true
+     },
+     "grille": {
+      "z": 1.38,
+      "low": 0.1114,
+      "high": 0.2574,
+      "inside": true
+     }
+    },
+    "repeat": {
+     "value": 0.0013,
+     "natural": {
+      "z": 1.46,
+      "low": 0.0001,
+      "high": 0.0018,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -0.49,
+      "low": 0.0002,
+      "high": 0.0058,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.74,
+      "low": 0.0019,
+      "high": 0.0817,
+      "inside": false
+     },
+     "grille": {
+      "z": -1.18,
+      "low": 0.0009,
+      "high": 0.0088,
+      "inside": true
+     }
+    },
+    "line_first": {
+     "value": -0.1411,
+     "natural": {
+      "z": -0.41,
+      "low": -0.1963,
+      "high": -0.0221,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -1.1,
+      "low": -0.1631,
+      "high": -0.0579,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -1.21,
+      "low": -0.182,
+      "high": 0.1861,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.99,
+      "low": -0.2174,
+      "high": -0.1189,
+      "inside": true
+     }
+    },
+    "line_last": {
+     "value": -0.1423,
+     "natural": {
+      "z": -0.48,
+      "low": -0.1893,
+      "high": -0.0309,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -1.11,
+      "low": -0.1666,
+      "high": -0.0505,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -1.45,
+      "low": -0.1664,
+      "high": 0.209,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.94,
+      "low": -0.2154,
+      "high": -0.1115,
+      "inside": true
+     }
+    }
+   }
+  }
+ },
+ "gates": {
+  "held_out_accuracy": false,
+  "left_out_mechanism_rejected": true,
+  "published_samples_named": true,
+  "passed": false
+ }
+}
