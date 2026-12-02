@@ -1,0 +1,62 @@
+{
+ "code_sha256": {
+  "voynich/mechanisms.py": "3fbc46d790094e6c66554f626a55d940b2cf13ff8e55b0db0a49683687c1d191",
+  "experiments/mechanism_tournament.py": "539378b9d057c9dd29b30eb5b520436a89b9a4257ee733bcf268112d9c87cb38"
+ },
+ "protocol_sha256": "81aa651c3c6982393a2d1572bdf7ff0ffca10b65cd95a665d2efc4a6b769b8c8",
+ "development_simulations_sha256": "c0feb9b99b6d1d00f1698c364cbc9d85d24f93d45bf0197b24d3b8adf639190c",
+ "development_sha256": "c1e81c2cc3b9d5080eb20911df35a1303a5c80d76e50e21178b0ca4bdaa42a65",
+ "settings": {
+  "train": 300,
+  "calibration": 200,
+  "control": 200,
+  "shrink": 0.3,
+  "quantile": 0.975,
+  "min_accuracy": 0.9,
+  "min_none": 0.8,
+  "strict_left_out": [
+   "natural",
+   "self_citation"
+  ],
+  "features": [
+   "order",
+   "copy_adjacent",
+   "copy_page",
+   "copy_other",
+   "page_vocabulary",
+   "near_hapax",
+   "hapax_types",
+   "length_adjacency",
+   "type_token",
+   "repeat"
+  ],
+  "classes": [
+   "natural",
+   "naibbe",
+   "self_citation",
+   "grille"
+  ],
+  "blocks": {
+   "herbal_A": [
+    "herbal",
+    "A"
+   ],
+   "stars_B": [
+    "stars",
+    "B"
+   ],
+   "balneological_B": [
+    "balneological",
+    "B"
+   ]
+  },
+  "shapes": {
+   "timm_development": 5254,
+   "timm_control": 5056,
+   "naibbe_reference": 20347,
+   "herbal_A": 7178,
+   "stars_B": 7897,
+   "balneological_B": 5218
+  }
+ }
+}

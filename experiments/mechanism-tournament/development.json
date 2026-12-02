@@ -1,0 +1,532 @@
+{
+ "timm_development": {
+  "accuracy": {
+   "natural": 0.975,
+   "naibbe": 0.96,
+   "self_citation": 0.975,
+   "grille": 0.975
+  },
+  "left_out": {
+   "natural": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "naibbe": {
+    "none": 0.525,
+    "mistaken_for": {
+     "self_citation": 0.36,
+     "grille": 0.115
+    }
+   },
+   "self_citation": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "grille": {
+    "none": 0.385,
+    "mistaken_for": {
+     "naibbe": 0.05,
+     "self_citation": 0.565
+    }
+   }
+  },
+  "published_sample": {
+   "tokens": 5254,
+   "nearest": "self_citation",
+   "call": "self_citation",
+   "distance": {
+    "natural": 471.65,
+    "naibbe": 2965.76,
+    "self_citation": 10.83,
+    "grille": 3189.56
+   },
+   "limit": 21.89,
+   "features": {
+    "order": {
+     "value": 0.0763,
+     "natural": {
+      "z": -1.76,
+      "low": 0.1861,
+      "high": 1.4393,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 0.49,
+      "low": 0.008,
+      "high": 0.1477,
+      "inside": true
+     },
+     "self_citation": {
+      "z": 0.79,
+      "low": -0.0222,
+      "high": 0.1814,
+      "inside": true
+     },
+     "grille": {
+      "z": 4.79,
+      "low": -0.0097,
+      "high": 0.04,
+      "inside": false
+     }
+    },
+    "copy_adjacent": {
+     "value": 0.3596,
+     "natural": {
+      "z": 9.66,
+      "low": 0.0391,
+      "high": 0.1447,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 3.54,
+      "low": 0.0493,
+      "high": 0.2598,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.07,
+      "low": 0.1315,
+      "high": 0.7021,
+      "inside": true
+     },
+     "grille": {
+      "z": 5.43,
+      "low": 0.0605,
+      "high": 0.2202,
+      "inside": false
+     }
+    },
+    "copy_page": {
+     "value": 0.3194,
+     "natural": {
+      "z": 11.83,
+      "low": 0.038,
+      "high": 0.1138,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 2.83,
+      "low": 0.0506,
+      "high": 0.2641,
+      "inside": false
+     },
+     "self_citation": {
+      "z": 1.88,
+      "low": 0.0501,
+      "high": 0.4222,
+      "inside": true
+     },
+     "grille": {
+      "z": 4.64,
+      "low": 0.0631,
+      "high": 0.2164,
+      "inside": false
+     }
+    },
+    "copy_other": {
+     "value": 0.2013,
+     "natural": {
+      "z": 7.23,
+      "low": 0.0273,
+      "high": 0.0918,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 1.05,
+      "low": 0.0508,
+      "high": 0.2655,
+      "inside": true
+     },
+     "self_citation": {
+      "z": 1.79,
+      "low": 0.0172,
+      "high": 0.2848,
+      "inside": true
+     },
+     "grille": {
+      "z": 1.72,
+      "low": 0.0642,
+      "high": 0.2206,
+      "inside": true
+     }
+    },
+    "page_vocabulary": {
+     "value": 0.9388,
+     "natural": {
+      "z": 3.07,
+      "low": 0.0911,
+      "high": 0.7352,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 52.81,
+      "low": -0.0239,
+      "high": 0.043,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.81,
+      "low": 0.48,
+      "high": 4.0944,
+      "inside": true
+     },
+     "grille": {
+      "z": 54.54,
+      "low": -0.046,
+      "high": 0.0261,
+      "inside": false
+     }
+    },
+    "near_hapax": {
+     "value": 0.0603,
+     "natural": {
+      "z": 6.83,
+      "low": 0.0093,
+      "high": 0.0358,
+      "inside": false
+     },
+     "naibbe": {
+      "z": -0.1,
+      "low": 0.035,
+      "high": 0.0882,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.89,
+      "low": 0.031,
+      "high": 0.1056,
+      "inside": true
+     },
+     "grille": {
+      "z": -1.45,
+      "low": 0.0546,
+      "high": 0.1067,
+      "inside": true
+     }
+    },
+    "hapax_types": {
+     "value": 0.5333,
+     "natural": {
+      "z": -1.21,
+      "low": 0.5297,
+      "high": 0.8352,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -4.14,
+      "low": 0.639,
+      "high": 0.8064,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.23,
+      "low": 0.3718,
+      "high": 0.7512,
+      "inside": true
+     },
+     "grille": {
+      "z": -1.46,
+      "low": 0.5096,
+      "high": 0.6527,
+      "inside": true
+     }
+    },
+    "length_adjacency": {
+     "value": 0.0168,
+     "natural": {
+      "z": 1.81,
+      "low": -0.2346,
+      "high": -0.007,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 2.13,
+      "low": -0.0566,
+      "high": 0.014,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.73,
+      "low": -0.0061,
+      "high": 0.2564,
+      "inside": true
+     },
+     "grille": {
+      "z": 0.85,
+      "low": -0.0461,
+      "high": 0.0429,
+      "inside": true
+     }
+    },
+    "type_token": {
+     "value": 0.2313,
+     "natural": {
+      "z": -1.07,
+      "low": 0.2123,
+      "high": 0.4973,
+      "inside": true
+     },
+     "naibbe": {
+      "z": -2.01,
+      "low": 0.2397,
+      "high": 0.5417,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -1.12,
+      "low": 0.131,
+      "high": 0.6367,
+      "inside": true
+     },
+     "grille": {
+      "z": -1.72,
+      "low": 0.2199,
+      "high": 0.4596,
+      "inside": true
+     }
+    },
+    "repeat": {
+     "value": 0.0101,
+     "natural": {
+      "z": 16.4,
+      "low": 0.0,
+      "high": 0.0021,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 5.1,
+      "low": 0.0001,
+      "high": 0.006,
+      "inside": false
+     },
+     "self_citation": {
+      "z": -0.46,
+      "low": 0.0021,
+      "high": 0.1123,
+      "inside": true
+     },
+     "grille": {
+      "z": 3.06,
+      "low": 0.0006,
+      "high": 0.0085,
+      "inside": false
+     }
+    },
+    "line_first": {
+     "value": -0.0212,
+     "natural": {
+      "z": 1.33,
+      "low": -0.1889,
+      "high": 0.0116,
+      "inside": true
+     },
+     "naibbe": {
+      "z": 1.01,
+      "low": -0.125,
+      "high": 0.0213,
+      "inside": true
+     },
+     "self_citation": {
+      "z": -0.1,
+      "low": -0.1783,
+      "high": 0.2549,
+      "inside": true
+     },
+     "grille": {
+      "z": 2.09,
+      "low": -0.1934,
+      "high": -0.0239,
+      "inside": false
+     }
+    },
+    "line_last": {
+     "value": 0.4524,
+     "natural": {
+      "z": 9.61,
+      "low": -0.1881,
+      "high": 0.0188,
+      "inside": false
+     },
+     "naibbe": {
+      "z": 13.2,
+      "low": -0.1258,
+      "high": 0.0238,
+      "inside": false
+     },
+     "self_citation": {
+      "z": 5.44,
+      "low": -0.1963,
+      "high": 0.1738,
+      "inside": false
+     },
+     "grille": {
+      "z": 13.08,
+      "low": -0.1948,
+      "high": -0.0234,
+      "inside": false
+     }
+    }
+   }
+  }
+ },
+ "timm_control": {
+  "accuracy": {
+   "natural": 0.975,
+   "naibbe": 0.965,
+   "self_citation": 0.975,
+   "grille": 0.975
+  },
+  "left_out": {
+   "natural": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "naibbe": {
+    "none": 0.48,
+    "mistaken_for": {
+     "self_citation": 0.36,
+     "grille": 0.16
+    }
+   },
+   "self_citation": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "grille": {
+    "none": 0.39,
+    "mistaken_for": {
+     "naibbe": 0.01,
+     "self_citation": 0.6
+    }
+   }
+  }
+ },
+ "naibbe_reference": {
+  "accuracy": {
+   "natural": 0.975,
+   "naibbe": 0.97,
+   "self_citation": 0.975,
+   "grille": 0.975
+  },
+  "left_out": {
+   "natural": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "naibbe": {
+    "none": 0.44,
+    "mistaken_for": {
+     "self_citation": 0.475,
+     "grille": 0.085
+    }
+   },
+   "self_citation": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "grille": {
+    "none": 0.345,
+    "mistaken_for": {
+     "naibbe": 0.065,
+     "self_citation": 0.59
+    }
+   }
+  }
+ },
+ "herbal_A": {
+  "accuracy": {
+   "natural": 0.975,
+   "naibbe": 0.97,
+   "self_citation": 0.975,
+   "grille": 0.975
+  },
+  "left_out": {
+   "natural": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "naibbe": {
+    "none": 0.555,
+    "mistaken_for": {
+     "self_citation": 0.275,
+     "grille": 0.17
+    }
+   },
+   "self_citation": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "grille": {
+    "none": 0.455,
+    "mistaken_for": {
+     "naibbe": 0.075,
+     "self_citation": 0.47
+    }
+   }
+  }
+ },
+ "stars_B": {
+  "accuracy": {
+   "natural": 0.975,
+   "naibbe": 0.965,
+   "self_citation": 0.975,
+   "grille": 0.975
+  },
+  "left_out": {
+   "natural": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "naibbe": {
+    "none": 0.61,
+    "mistaken_for": {
+     "self_citation": 0.3,
+     "grille": 0.09
+    }
+   },
+   "self_citation": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "grille": {
+    "none": 0.355,
+    "mistaken_for": {
+     "naibbe": 0.115,
+     "self_citation": 0.53
+    }
+   }
+  }
+ },
+ "balneological_B": {
+  "accuracy": {
+   "natural": 0.975,
+   "naibbe": 0.975,
+   "self_citation": 0.975,
+   "grille": 0.975
+  },
+  "left_out": {
+   "natural": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "naibbe": {
+    "none": 0.475,
+    "mistaken_for": {
+     "self_citation": 0.39,
+     "grille": 0.135
+    }
+   },
+   "self_citation": {
+    "none": 1.0,
+    "mistaken_for": {}
+   },
+   "grille": {
+    "none": 0.4,
+    "mistaken_for": {
+     "naibbe": 0.025,
+     "self_citation": 0.575
+    }
+   }
+  }
+ }
+}
