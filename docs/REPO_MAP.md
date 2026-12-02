@@ -168,7 +168,7 @@ Other folders:
 | RESPACING 9 development | `respacing9_development.py` | `respacing9-development/` | confirmed rule 13/24; candidate 19/24, 0 false; 5 negatives capped, not frozen |
 | Language screen on non-reserved Voynich pages | `voynich_language_screen.py` | `voynich-language-screen/` (archive with block manifest) | pre-registered, run once: 0 accepted; 3 blocks inconclusive (work limit), 1 unreadable; manuscript ≈ its own shuffle |
 | Mechanism tournament | `mechanism_tournament.py`, `_v2.py`, `_v3.py`; libraries `voynich/mechanisms.py`, `mechanisms_v2.py` | `mechanism-tournament/`, `-v2/`, `-v3/` | round one failed its control; round two passed and was scored once: herbal A self-citation at the limit, two B blocks none; round three (wider copying family): two of three blocks called copying |
-| Label cribs | `label_cribs.py` | `label-cribs/` | scored once: 0 of 3 usable pairs hit; no link found, too few pairs to decide |
+| Label cribs | `label_cribs.py`, `label_cribs_v2.py` | `label-cribs/`, `label-cribs-v2/` | both scored once: no plant label on its matched herbal page (0 of 11 single-label pairs); round one had two wrong assignments, corrected in round two |
 
 ## Tests (`tests/`)
 

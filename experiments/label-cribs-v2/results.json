@@ -1,0 +1,168 @@
+{
+  "pairs": [
+    {
+      "fragment": 240,
+      "herbal": "f19r",
+      "currier": "A",
+      "grade": "same",
+      "set": "fresh",
+      "label": "loralody",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "fragment": 80,
+      "herbal": "f51r",
+      "currier": "A",
+      "grade": "similar",
+      "set": "fresh",
+      "label": "oaro",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.07058823529411765
+    },
+    {
+      "fragment": 94,
+      "herbal": "f96v",
+      "currier": "A",
+      "grade": "similar",
+      "set": "fresh",
+      "label": "tolsasy",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "fragment": 95,
+      "herbal": "f44r",
+      "currier": "A",
+      "grade": "similar",
+      "set": "fresh",
+      "label": "otoldy",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.058823529411764705,
+      "near_chance": 0.15294117647058825
+    },
+    {
+      "fragment": 116,
+      "herbal": "f96v",
+      "currier": "A",
+      "grade": "similar",
+      "set": "fresh",
+      "label": "sochorcfhy",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "fragment": 133,
+      "herbal": "f13v",
+      "currier": "A",
+      "grade": "similar",
+      "set": "fresh",
+      "label": "opchor",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.03529411764705882,
+      "near_chance": 0.3764705882352941
+    },
+    {
+      "fragment": 136,
+      "herbal": "f90v2",
+      "currier": "A",
+      "grade": "similar",
+      "set": "fresh",
+      "label": "ykchochdy",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "fragment": 225,
+      "herbal": "f36r",
+      "currier": "A",
+      "grade": "similar",
+      "set": "fresh",
+      "label": "sarol",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.03529411764705882
+    },
+    {
+      "fragment": 113,
+      "herbal": "f55r",
+      "currier": "B",
+      "grade": "compare",
+      "set": "fresh",
+      "label": "doldam",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.03571428571428571,
+      "near_chance": 0.03571428571428571
+    },
+    {
+      "fragment": 110,
+      "herbal": "f90v1",
+      "currier": "A",
+      "grade": "compare",
+      "set": "seen",
+      "label": "otal.chor.olekor",
+      "exact": true,
+      "near": true,
+      "exact_chance": 0.7647058823529411,
+      "near_chance": 1.0
+    },
+    {
+      "fragment": 212,
+      "herbal": "f18v",
+      "currier": "A",
+      "grade": "same",
+      "set": "seen",
+      "label": "koldarod",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    },
+    {
+      "fragment": 213,
+      "herbal": "f23r",
+      "currier": "A",
+      "grade": "same",
+      "set": "seen",
+      "label": "odalydary",
+      "exact": false,
+      "near": false,
+      "exact_chance": 0.011764705882352941,
+      "near_chance": 0.011764705882352941
+    }
+  ],
+  "fresh_exact": {
+    "pairs": 9,
+    "hits": 0,
+    "p": 0.9999999999999964
+  },
+  "fresh_near": {
+    "pairs": 9,
+    "hits": 0,
+    "p": 1.0000000000000007
+  },
+  "all_exact": {
+    "pairs": 12,
+    "hits": 1,
+    "p": 0.8126016884940856
+  },
+  "all_near": {
+    "pairs": 12,
+    "hits": 1,
+    "p": 0.9999999999999971
+  }
+}

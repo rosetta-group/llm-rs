@@ -1267,3 +1267,17 @@ same plant, using Stolfi's repeated-plant list (downloaded with approval).
 - Recorded as "no link found". Three pairs cannot rule a link out.
 
 [Report](experiments/label-cribs/REPORT.md). Reserved pages not read.
+
+## 2026-12-02: Label cribs round two, nine fresh pairs, no link found
+
+More matches from voynich.nu (downloaded with approval). Labels looked up by Petersen fragment
+number, which the ZL transcription carries.
+
+- The lookup showed two of round one's five assignments were wrong (f19r, f51r). Both rescored here.
+- Protocol committed `b5195a0` before scoring. Result, once: 0 exact and 0 near hits in 9 fresh pairs.
+- All three valid "same plant" pairs (fragments 212, 213, 240) miss; their labels are on no other
+  herbal A page.
+- Read: a strong, regular label–page link is unlikely; a weak one is not excluded. Twenty listed
+  matches could not be scored (no fragment number or no label).
+
+[Report](experiments/label-cribs-v2/REPORT.md). Reserved pages not read.

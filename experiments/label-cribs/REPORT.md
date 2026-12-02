@@ -3,6 +3,12 @@
 2 December 2026. [Protocol](PROTOCOL.md) committed before scoring (`7d83fea`). The 30 reserved
 pages were not read. No Voynich text was decoded.
 
+## Correction, same day
+
+[Round two](../label-cribs-v2/REPORT.md) looked labels up by fragment number and found two wrong
+assignments below: f19r belongs with `loralody` (not `opchdard`) and f51r with `oaro` (not `okos`).
+The primary result rests on two valid pairs. Both corrected pairs were rescored in round two and miss.
+
 ## What was done
 
 - Took Stolfi's list of plants drawn twice: once small in the pharmaceutical section, once full
