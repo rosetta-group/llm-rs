@@ -167,6 +167,7 @@ Other folders:
 | Transfer length-code rescoring | `transfer_length_rescore.py` (+ `voynich/rejection_v3.py`) | `transfer-length-rescore/` | bug +0.13 bits/letter; honest 20/24 but one Catalan→Occitan omitted-language acceptance; 0.45 ceiling or grouping clean |
 | RESPACING 9 development | `respacing9_development.py` | `respacing9-development/` | confirmed rule 13/24; candidate 19/24, 0 false; 5 negatives capped, not frozen |
 | Language screen on non-reserved Voynich pages | `voynich_language_screen.py` | `voynich-language-screen/` (archive with block manifest) | pre-registered, run once: 0 accepted; 3 blocks inconclusive (work limit), 1 unreadable; manuscript ≈ its own shuffle |
+| Mechanism tournament | `mechanism_tournament.py`, `mechanism_tournament_v2.py`; library `voynich/mechanisms.py` | `mechanism-tournament/`, `mechanism-tournament-v2/` | round one failed its control; round two passed and was scored once: herbal A self-citation at the limit, two B blocks none |
 
 ## Tests (`tests/`)
 

@@ -1218,3 +1218,22 @@ The closure verification is in
 Earlier frozen reports, code, source hashes and scores are preserved. This entry
 and the closure document are documentation changes, not a new experiment or a
 commit/publication of the accumulated working tree.
+
+## 2026-12-02: Mechanism tournament on the non-reserved Voynich pages
+
+Asked which kind of process produces text like the manuscript, without decoding. Four generators
+(natural language, Naibbe, self-citation, table-and-grille), ten key-free statistics, a classifier
+with a "none of these" answer, simulations poured into each block's exact page and line layout.
+
+- Round one (`a92dcb4`): gate one failed, natural language named in 83.5–90% of fresh simulations
+  against 90%. Every miss was a "none"; the plaintext halves held different genres. Not scored.
+- Round two (`5b0e20b`): plaintext split by alternating blocks; all three gates passed. The published
+  Timm half and Naibbe reference were named correctly.
+- Manuscript, once: herbal A called self-citation at the limit (24.7 against 25.9); stars B and
+  balneological B called none. Natural, Naibbe and grille are 7–19 times further in every block.
+  Page vocabulary (0.12–0.14 bits) is below the copying generator's range and inside natural
+  language's; line-edge gains in B are outside every mechanism.
+- Declared limit: the self-citation family absorbs about half of left-out Naibbe or grille texts,
+  so its call reads "self-citation or an unmodelled process".
+
+[Report](experiments/mechanism-tournament-v2/REPORT.md). Reserved pages not read; recovery gate unchanged.
