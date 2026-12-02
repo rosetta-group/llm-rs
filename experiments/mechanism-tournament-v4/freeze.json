@@ -1,0 +1,65 @@
+{
+ "code_sha256": {
+  "voynich/mechanisms.py": "3fbc46d790094e6c66554f626a55d940b2cf13ff8e55b0db0a49683687c1d191",
+  "voynich/mechanisms_v2.py": "99fbfeb72d4775112bfb31af1491b2027c3c270ba097ff40cd98c2b672382e5f",
+  "experiments/mechanism_tournament_v4.py": "02f7eaec9474297d52c9d889c49ff38464ccae2dbbf54ca3c79bc4f329afebad"
+ },
+ "protocol_sha256": "1e5570b15dbd2225144784003d5a944212643bff3e981beaf8bf89eacb9e4bf3",
+ "development_simulations_sha256": "5e5581fe7e7247214675e9b28fd5ef25a13daae935ea56a81661eb7097658e9e",
+ "development_sha256": "9c953494e78f502434d0c72ac88dd5f73df678f82bc9b77eda6df87c8a03e4ce",
+ "settings": {
+  "train": 300,
+  "calibration": 200,
+  "control": 200,
+  "shrink": 0.3,
+  "quantile": 0.975,
+  "min_accuracy": 0.9,
+  "min_none": 0.8,
+  "strict_left_out": [
+   "natural",
+   "copying"
+  ],
+  "features": [
+   "order",
+   "copy_adjacent",
+   "copy_page",
+   "copy_other",
+   "page_vocabulary",
+   "near_hapax",
+   "hapax_types",
+   "length_adjacency",
+   "type_token",
+   "repeat",
+   "line_first",
+   "line_last"
+  ],
+  "classes": [
+   "natural",
+   "naibbe",
+   "copying",
+   "grille"
+  ],
+  "blocks": {
+   "herbal_A": [
+    "herbal",
+    "A"
+   ],
+   "stars_B": [
+    "stars",
+    "B"
+   ],
+   "balneological_B": [
+    "balneological",
+    "B"
+   ]
+  },
+  "shapes": {
+   "timm_development": 5254,
+   "timm_control": 5056,
+   "naibbe_reference": 20347,
+   "herbal_A": 653,
+   "stars_B": 2818,
+   "balneological_B": 973
+  }
+ }
+}
