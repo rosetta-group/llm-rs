@@ -1,0 +1,2345 @@
+{
+ "settings": {
+  "window": 7,
+  "top": 30,
+  "min_trend_count": 40,
+  "min_group_pages": 8,
+  "fdr": 0.05,
+  "permutations": 20000,
+  "order": "current binding: folio, recto before verso, panel; fRos between f85r2 and f86v3; no misbinding correction"
+ },
+ "page_order": [
+  {
+   "page": "f1r",
+   "section": "text",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 206
+  },
+  {
+   "page": "f1v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 91
+  },
+  {
+   "page": "f2r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 101
+  },
+  {
+   "page": "f2v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 61
+  },
+  {
+   "page": "f3r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 114
+  },
+  {
+   "page": "f3v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 84
+  },
+  {
+   "page": "f4r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f4v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f5r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f5v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f6r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 84
+  },
+  {
+   "page": "f6v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 112
+  },
+  {
+   "page": "f7r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 66
+  },
+  {
+   "page": "f7v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 77
+  },
+  {
+   "page": "f8r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 147
+  },
+  {
+   "page": "f8v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 118
+  },
+  {
+   "page": "f9r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 82
+  },
+  {
+   "page": "f9v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 84
+  },
+  {
+   "page": "f10r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f10v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f11r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 57
+  },
+  {
+   "page": "f11v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 48
+  },
+  {
+   "page": "f13r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 75
+  },
+  {
+   "page": "f13v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 67
+  },
+  {
+   "page": "f14r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 75
+  },
+  {
+   "page": "f14v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 74
+  },
+  {
+   "page": "f15r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 94
+  },
+  {
+   "page": "f15v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 69
+  },
+  {
+   "page": "f16r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 82
+  },
+  {
+   "page": "f16v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 74
+  },
+  {
+   "page": "f17r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 76
+  },
+  {
+   "page": "f17v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 131
+  },
+  {
+   "page": "f18r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 82
+  },
+  {
+   "page": "f18v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 68
+  },
+  {
+   "page": "f19r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 78
+  },
+  {
+   "page": "f19v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 73
+  },
+  {
+   "page": "f20r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 88
+  },
+  {
+   "page": "f20v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 84
+  },
+  {
+   "page": "f21r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 103
+  },
+  {
+   "page": "f21v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 58
+  },
+  {
+   "page": "f22r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 106
+  },
+  {
+   "page": "f22v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 75
+  },
+  {
+   "page": "f23r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 105
+  },
+  {
+   "page": "f23v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 93
+  },
+  {
+   "page": "f24r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 109
+  },
+  {
+   "page": "f24v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 80
+  },
+  {
+   "page": "f25r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 46
+  },
+  {
+   "page": "f25v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 59
+  },
+  {
+   "page": "f26r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 90
+  },
+  {
+   "page": "f26v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 92
+  },
+  {
+   "page": "f27r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f27v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f28r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 68
+  },
+  {
+   "page": "f28v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 67
+  },
+  {
+   "page": "f29r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 64
+  },
+  {
+   "page": "f29v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 91
+  },
+  {
+   "page": "f30r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 97
+  },
+  {
+   "page": "f30v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 61
+  },
+  {
+   "page": "f31r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 98
+  },
+  {
+   "page": "f31v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 106
+  },
+  {
+   "page": "f32r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 75
+  },
+  {
+   "page": "f32v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 86
+  },
+  {
+   "page": "f33r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 71
+  },
+  {
+   "page": "f33v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 113
+  },
+  {
+   "page": "f34r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f34v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f35r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 93
+  },
+  {
+   "page": "f35v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 90
+  },
+  {
+   "page": "f36r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 63
+  },
+  {
+   "page": "f36v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 73
+  },
+  {
+   "page": "f37r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 77
+  },
+  {
+   "page": "f37v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 87
+  },
+  {
+   "page": "f38r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f38v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f39r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 152
+  },
+  {
+   "page": "f39v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 143
+  },
+  {
+   "page": "f40r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 100
+  },
+  {
+   "page": "f40v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 103
+  },
+  {
+   "page": "f41r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "5",
+   "reserved": false,
+   "tokens": 86
+  },
+  {
+   "page": "f41v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "5",
+   "reserved": false,
+   "tokens": 62
+  },
+  {
+   "page": "f42r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 137
+  },
+  {
+   "page": "f42v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 115
+  },
+  {
+   "page": "f43r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 150
+  },
+  {
+   "page": "f43v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 146
+  },
+  {
+   "page": "f44r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 73
+  },
+  {
+   "page": "f44v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 99
+  },
+  {
+   "page": "f45r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 88
+  },
+  {
+   "page": "f45v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 80
+  },
+  {
+   "page": "f46r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 155
+  },
+  {
+   "page": "f46v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 107
+  },
+  {
+   "page": "f47r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 74
+  },
+  {
+   "page": "f47v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 82
+  },
+  {
+   "page": "f48r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "5",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f48v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "5",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f49r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 110
+  },
+  {
+   "page": "f49v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 140
+  },
+  {
+   "page": "f50r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 88
+  },
+  {
+   "page": "f50v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 95
+  },
+  {
+   "page": "f51r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 80
+  },
+  {
+   "page": "f51v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 76
+  },
+  {
+   "page": "f52r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 64
+  },
+  {
+   "page": "f52v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 71
+  },
+  {
+   "page": "f53r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 57
+  },
+  {
+   "page": "f53v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 71
+  },
+  {
+   "page": "f54r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 102
+  },
+  {
+   "page": "f54v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 91
+  },
+  {
+   "page": "f55r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 116
+  },
+  {
+   "page": "f55v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 98
+  },
+  {
+   "page": "f56r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 100
+  },
+  {
+   "page": "f56v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 89
+  },
+  {
+   "page": "f57r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "5",
+   "reserved": false,
+   "tokens": 81
+  },
+  {
+   "page": "f58r",
+   "section": "stars",
+   "currier": "A",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f58v",
+   "section": "stars",
+   "currier": "A",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f65v",
+   "section": "herbal",
+   "currier": "unknown",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 40
+  },
+  {
+   "page": "f66r",
+   "section": "text",
+   "currier": "B",
+   "hand": "5",
+   "reserved": false,
+   "tokens": 289
+  },
+  {
+   "page": "f66v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "5",
+   "reserved": false,
+   "tokens": 106
+  },
+  {
+   "page": "f67r1",
+   "section": "astronomical",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": false,
+   "tokens": 38
+  },
+  {
+   "page": "f67r2",
+   "section": "astronomical",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": false,
+   "tokens": 122
+  },
+  {
+   "page": "f67v2",
+   "section": "cosmological",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": false,
+   "tokens": 30
+  },
+  {
+   "page": "f68r1",
+   "section": "astronomical",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f68r2",
+   "section": "astronomical",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f68v2",
+   "section": "astronomical",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f68v3",
+   "section": "cosmological",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f69r",
+   "section": "cosmological",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": false,
+   "tokens": 36
+  },
+  {
+   "page": "f70r2",
+   "section": "cosmological",
+   "currier": "unknown",
+   "hand": "4",
+   "reserved": false,
+   "tokens": 100
+  },
+  {
+   "page": "f75r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 415
+  },
+  {
+   "page": "f75v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 322
+  },
+  {
+   "page": "f76r",
+   "section": "text",
+   "currier": "B",
+   "hand": "2",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f76v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f77r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 314
+  },
+  {
+   "page": "f77v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 315
+  },
+  {
+   "page": "f78r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f78v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f79r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 374
+  },
+  {
+   "page": "f79v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 353
+  },
+  {
+   "page": "f80r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 429
+  },
+  {
+   "page": "f80v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 374
+  },
+  {
+   "page": "f81r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 209
+  },
+  {
+   "page": "f81v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 247
+  },
+  {
+   "page": "f82r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 276
+  },
+  {
+   "page": "f82v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 306
+  },
+  {
+   "page": "f83r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 337
+  },
+  {
+   "page": "f83v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 254
+  },
+  {
+   "page": "f84r",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 352
+  },
+  {
+   "page": "f84v",
+   "section": "balneological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 340
+  },
+  {
+   "page": "f85r1",
+   "section": "text",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 341
+  },
+  {
+   "page": "f85r2",
+   "section": "cosmological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 105
+  },
+  {
+   "page": "fRos",
+   "section": "cosmological",
+   "currier": "B",
+   "hand": "4",
+   "reserved": false,
+   "tokens": 34
+  },
+  {
+   "page": "f86v3",
+   "section": "cosmological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 273
+  },
+  {
+   "page": "f86v4",
+   "section": "cosmological",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 48
+  },
+  {
+   "page": "f86v5",
+   "section": "text",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 389
+  },
+  {
+   "page": "f86v6",
+   "section": "text",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 484
+  },
+  {
+   "page": "f87r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 99
+  },
+  {
+   "page": "f87v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 91
+  },
+  {
+   "page": "f88r",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 132
+  },
+  {
+   "page": "f88v",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 128
+  },
+  {
+   "page": "f89r1",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 126
+  },
+  {
+   "page": "f89r2",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 209
+  },
+  {
+   "page": "f89v1",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 144
+  },
+  {
+   "page": "f89v2",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 162
+  },
+  {
+   "page": "f90r1",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 67
+  },
+  {
+   "page": "f90r2",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 46
+  },
+  {
+   "page": "f90v1",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 94
+  },
+  {
+   "page": "f90v2",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 63
+  },
+  {
+   "page": "f93r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 151
+  },
+  {
+   "page": "f93v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 85
+  },
+  {
+   "page": "f94r",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 78
+  },
+  {
+   "page": "f94v",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 97
+  },
+  {
+   "page": "f95r1",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 101
+  },
+  {
+   "page": "f95r2",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 79
+  },
+  {
+   "page": "f95v1",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 118
+  },
+  {
+   "page": "f95v2",
+   "section": "herbal",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 59
+  },
+  {
+   "page": "f96r",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 83
+  },
+  {
+   "page": "f96v",
+   "section": "herbal",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 56
+  },
+  {
+   "page": "f99r",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 158
+  },
+  {
+   "page": "f99v",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 148
+  },
+  {
+   "page": "f100r",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 88
+  },
+  {
+   "page": "f100v",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 79
+  },
+  {
+   "page": "f101r",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 223
+  },
+  {
+   "page": "f101v",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 182
+  },
+  {
+   "page": "f102r1",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 102
+  },
+  {
+   "page": "f102r2",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 136
+  },
+  {
+   "page": "f102v1",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 113
+  },
+  {
+   "page": "f102v2",
+   "section": "pharmaceutical",
+   "currier": "A",
+   "hand": "1",
+   "reserved": false,
+   "tokens": 161
+  },
+  {
+   "page": "f103r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 516
+  },
+  {
+   "page": "f103v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 445
+  },
+  {
+   "page": "f104r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 446
+  },
+  {
+   "page": "f104v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 471
+  },
+  {
+   "page": "f105r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 372
+  },
+  {
+   "page": "f105v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 394
+  },
+  {
+   "page": "f106r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 425
+  },
+  {
+   "page": "f106v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 439
+  },
+  {
+   "page": "f107r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f107v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f108r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f108v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f111r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 616
+  },
+  {
+   "page": "f111v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 555
+  },
+  {
+   "page": "f112r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 390
+  },
+  {
+   "page": "f112v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 410
+  },
+  {
+   "page": "f113r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 523
+  },
+  {
+   "page": "f113v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 496
+  },
+  {
+   "page": "f114r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f114v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": true,
+   "tokens": 0
+  },
+  {
+   "page": "f115r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "2",
+   "reserved": false,
+   "tokens": 456
+  },
+  {
+   "page": "f115v",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 403
+  },
+  {
+   "page": "f116r",
+   "section": "stars",
+   "currier": "B",
+   "hand": "3",
+   "reserved": false,
+   "tokens": 540
+  }
+ ],
+ "reserved_pages": [
+  "f4r",
+  "f4v",
+  "f5r",
+  "f5v",
+  "f10r",
+  "f10v",
+  "f27r",
+  "f27v",
+  "f34r",
+  "f34v",
+  "f38r",
+  "f38v",
+  "f48r",
+  "f48v",
+  "f58r",
+  "f58v",
+  "f68r1",
+  "f68r2",
+  "f68v2",
+  "f68v3",
+  "f76r",
+  "f76v",
+  "f78r",
+  "f78v",
+  "f107r",
+  "f107v",
+  "f108r",
+  "f108v",
+  "f114r",
+  "f114v"
+ ],
+ "tokens": 28006,
+ "top_words": [
+  "daiin",
+  "ol",
+  "chedy",
+  "aiin",
+  "shedy",
+  "chol",
+  "or",
+  "s",
+  "ar",
+  "chey",
+  "dar",
+  "qokain",
+  "qokeey",
+  "shey",
+  "qokeedy",
+  "dy",
+  "qokaiin",
+  "y",
+  "qokedy",
+  "chor",
+  "dal",
+  "dain",
+  "okaiin",
+  "al",
+  "qokal",
+  "shol",
+  "cheey",
+  "l",
+  "cheol",
+  "qoky"
+ ],
+ "variance": {
+  "daiin": {
+   "count": 700,
+   "rate": 0.0249946440048561,
+   "r2_language": 0.349,
+   "r2_section_language": 0.376,
+   "r2_section_language_hand": 0.379,
+   "r2_added_by_position": 0.019,
+   "r2_position_shuffled_mean": 0.016,
+   "position_p": 0.3027,
+   "binomial_noise_share": 0.305
+  },
+  "ol": {
+   "count": 439,
+   "rate": 0.015675212454474043,
+   "r2_language": 0.065,
+   "r2_section_language": 0.378,
+   "r2_section_language_hand": 0.392,
+   "r2_added_by_position": 0.044,
+   "r2_position_shuffled_mean": 0.076,
+   "position_p": 0.6833,
+   "binomial_noise_share": 0.285
+  },
+  "chedy": {
+   "count": 375,
+   "rate": 0.01338998785974434,
+   "r2_language": 0.558,
+   "r2_section_language": 0.67,
+   "r2_section_language_hand": 0.677,
+   "r2_added_by_position": 0.017,
+   "r2_position_shuffled_mean": 0.028,
+   "position_p": 0.7293,
+   "binomial_noise_share": 0.279
+  },
+  "aiin": {
+   "count": 361,
+   "rate": 0.012890094979647219,
+   "r2_language": 0.115,
+   "r2_section_language": 0.417,
+   "r2_section_language_hand": 0.505,
+   "r2_added_by_position": 0.038,
+   "r2_position_shuffled_mean": 0.057,
+   "position_p": 0.7862,
+   "binomial_noise_share": 0.384
+  },
+  "shedy": {
+   "count": 327,
+   "rate": 0.011676069413697065,
+   "r2_language": 0.315,
+   "r2_section_language": 0.653,
+   "r2_section_language_hand": 0.677,
+   "r2_added_by_position": 0.063,
+   "r2_position_shuffled_mean": 0.028,
+   "position_p": 0.038,
+   "binomial_noise_share": 0.174
+  },
+  "chol": {
+   "count": 325,
+   "rate": 0.011604656145111763,
+   "r2_language": 0.365,
+   "r2_section_language": 0.392,
+   "r2_section_language_hand": 0.398,
+   "r2_added_by_position": 0.009,
+   "r2_position_shuffled_mean": 0.016,
+   "position_p": 0.7123,
+   "binomial_noise_share": 0.383
+  },
+  "or": {
+   "count": 311,
+   "rate": 0.01110476326501464,
+   "r2_language": 0.01,
+   "r2_section_language": 0.226,
+   "r2_section_language_hand": 0.29,
+   "r2_added_by_position": 0.043,
+   "r2_position_shuffled_mean": 0.067,
+   "position_p": 0.8651,
+   "binomial_noise_share": 0.496
+  },
+  "s": {
+   "count": 273,
+   "rate": 0.00974791116189388,
+   "r2_language": 0.237,
+   "r2_section_language": 0.288,
+   "r2_section_language_hand": 0.295,
+   "r2_added_by_position": 0.068,
+   "r2_position_shuffled_mean": 0.028,
+   "position_p": 0.011,
+   "binomial_noise_share": 0.451
+  },
+  "ar": {
+   "count": 258,
+   "rate": 0.009212311647504107,
+   "r2_language": 0.258,
+   "r2_section_language": 0.531,
+   "r2_section_language_hand": 0.616,
+   "r2_added_by_position": 0.03,
+   "r2_position_shuffled_mean": 0.041,
+   "position_p": 0.7153,
+   "binomial_noise_share": 0.429
+  },
+  "chey": {
+   "count": 257,
+   "rate": 0.009176605013211455,
+   "r2_language": 0.022,
+   "r2_section_language": 0.108,
+   "r2_section_language_hand": 0.117,
+   "r2_added_by_position": 0.031,
+   "r2_position_shuffled_mean": 0.056,
+   "position_p": 0.8971,
+   "binomial_noise_share": 0.669
+  },
+  "dar": {
+   "count": 250,
+   "rate": 0.008926658573162894,
+   "r2_language": 0.006,
+   "r2_section_language": 0.164,
+   "r2_section_language_hand": 0.199,
+   "r2_added_by_position": 0.059,
+   "r2_position_shuffled_mean": 0.051,
+   "position_p": 0.3107,
+   "binomial_noise_share": 0.633
+  },
+  "qokain": {
+   "count": 242,
+   "rate": 0.00864100549882168,
+   "r2_language": 0.198,
+   "r2_section_language": 0.49,
+   "r2_section_language_hand": 0.492,
+   "r2_added_by_position": 0.117,
+   "r2_position_shuffled_mean": 0.042,
+   "position_p": 0.042,
+   "binomial_noise_share": 0.124
+  },
+  "qokeey": {
+   "count": 236,
+   "rate": 0.008426765693065772,
+   "r2_language": 0.133,
+   "r2_section_language": 0.311,
+   "r2_section_language_hand": 0.337,
+   "r2_added_by_position": 0.059,
+   "r2_position_shuffled_mean": 0.046,
+   "position_p": 0.2657,
+   "binomial_noise_share": 0.258
+  },
+  "shey": {
+   "count": 230,
+   "rate": 0.008212525887309863,
+   "r2_language": 0.042,
+   "r2_section_language": 0.197,
+   "r2_section_language_hand": 0.199,
+   "r2_added_by_position": 0.065,
+   "r2_position_shuffled_mean": 0.077,
+   "position_p": 0.6224,
+   "binomial_noise_share": 0.417
+  },
+  "qokeedy": {
+   "count": 225,
+   "rate": 0.008033992715846604,
+   "r2_language": 0.239,
+   "r2_section_language": 0.497,
+   "r2_section_language_hand": 0.503,
+   "r2_added_by_position": 0.024,
+   "r2_position_shuffled_mean": 0.035,
+   "position_p": 0.5285,
+   "binomial_noise_share": 0.163
+  },
+  "dy": {
+   "count": 209,
+   "rate": 0.007462686567164179,
+   "r2_language": 0.071,
+   "r2_section_language": 0.212,
+   "r2_section_language_hand": 0.227,
+   "r2_added_by_position": 0.065,
+   "r2_position_shuffled_mean": 0.033,
+   "position_p": 0.045,
+   "binomial_noise_share": 0.517
+  },
+  "qokaiin": {
+   "count": 206,
+   "rate": 0.007355566664286224,
+   "r2_language": 0.206,
+   "r2_section_language": 0.251,
+   "r2_section_language_hand": 0.292,
+   "r2_added_by_position": 0.067,
+   "r2_position_shuffled_mean": 0.073,
+   "position_p": 0.5554,
+   "binomial_noise_share": 0.321
+  },
+  "y": {
+   "count": 199,
+   "rate": 0.007105620224237663,
+   "r2_language": 0.019,
+   "r2_section_language": 0.091,
+   "r2_section_language_hand": 0.117,
+   "r2_added_by_position": 0.08,
+   "r2_position_shuffled_mean": 0.046,
+   "position_p": 0.0529,
+   "binomial_noise_share": 0.824
+  },
+  "qokedy": {
+   "count": 193,
+   "rate": 0.0068913804184817535,
+   "r2_language": 0.173,
+   "r2_section_language": 0.463,
+   "r2_section_language_hand": 0.51,
+   "r2_added_by_position": 0.089,
+   "r2_position_shuffled_mean": 0.059,
+   "position_p": 0.1608,
+   "binomial_noise_share": 0.202
+  },
+  "chor": {
+   "count": 181,
+   "rate": 0.006462900806969935,
+   "r2_language": 0.368,
+   "r2_section_language": 0.406,
+   "r2_section_language_hand": 0.411,
+   "r2_added_by_position": 0.109,
+   "r2_position_shuffled_mean": 0.013,
+   "position_p": 0.001,
+   "binomial_noise_share": 0.461
+  },
+  "dal": {
+   "count": 173,
+   "rate": 0.006177247732628723,
+   "r2_language": 0.014,
+   "r2_section_language": 0.149,
+   "r2_section_language_hand": 0.187,
+   "r2_added_by_position": 0.183,
+   "r2_position_shuffled_mean": 0.088,
+   "position_p": 0.005,
+   "binomial_noise_share": 0.541
+  },
+  "dain": {
+   "count": 163,
+   "rate": 0.005820181389702207,
+   "r2_language": 0.072,
+   "r2_section_language": 0.175,
+   "r2_section_language_hand": 0.179,
+   "r2_added_by_position": 0.032,
+   "r2_position_shuffled_mean": 0.03,
+   "position_p": 0.3786,
+   "binomial_noise_share": 0.643
+  },
+  "okaiin": {
+   "count": 161,
+   "rate": 0.005748768121116903,
+   "r2_language": 0.066,
+   "r2_section_language": 0.139,
+   "r2_section_language_hand": 0.166,
+   "r2_added_by_position": 0.028,
+   "r2_position_shuffled_mean": 0.047,
+   "position_p": 0.7363,
+   "binomial_noise_share": 0.606
+  },
+  "al": {
+   "count": 158,
+   "rate": 0.005641648218238949,
+   "r2_language": 0.135,
+   "r2_section_language": 0.441,
+   "r2_section_language_hand": 0.448,
+   "r2_added_by_position": 0.125,
+   "r2_position_shuffled_mean": 0.067,
+   "position_p": 0.039,
+   "binomial_noise_share": 0.432
+  },
+  "qokal": {
+   "count": 156,
+   "rate": 0.005570234949653646,
+   "r2_language": 0.135,
+   "r2_section_language": 0.469,
+   "r2_section_language_hand": 0.479,
+   "r2_added_by_position": 0.056,
+   "r2_position_shuffled_mean": 0.056,
+   "position_p": 0.3726,
+   "binomial_noise_share": 0.218
+  },
+  "shol": {
+   "count": 150,
+   "rate": 0.005355995143897736,
+   "r2_language": 0.141,
+   "r2_section_language": 0.212,
+   "r2_section_language_hand": 0.217,
+   "r2_added_by_position": 0.011,
+   "r2_position_shuffled_mean": 0.021,
+   "position_p": 0.7483,
+   "binomial_noise_share": 0.451
+  },
+  "cheey": {
+   "count": 147,
+   "rate": 0.0052488752410197815,
+   "r2_language": 0.03,
+   "r2_section_language": 0.169,
+   "r2_section_language_hand": 0.245,
+   "r2_added_by_position": 0.041,
+   "r2_position_shuffled_mean": 0.047,
+   "position_p": 0.5764,
+   "binomial_noise_share": 0.657
+  },
+  "l": {
+   "count": 137,
+   "rate": 0.004891808898093266,
+   "r2_language": 0.048,
+   "r2_section_language": 0.31,
+   "r2_section_language_hand": 0.358,
+   "r2_added_by_position": 0.022,
+   "r2_position_shuffled_mean": 0.029,
+   "position_p": 0.5015,
+   "binomial_noise_share": 0.454
+  },
+  "cheol": {
+   "count": 135,
+   "rate": 0.004820395629507963,
+   "r2_language": 0.033,
+   "r2_section_language": 0.248,
+   "r2_section_language_hand": 0.264,
+   "r2_added_by_position": 0.042,
+   "r2_position_shuffled_mean": 0.036,
+   "position_p": 0.3037,
+   "binomial_noise_share": 0.548
+  },
+  "qoky": {
+   "count": 126,
+   "rate": 0.0044990359208740985,
+   "r2_language": 0.045,
+   "r2_section_language": 0.215,
+   "r2_section_language_hand": 0.315,
+   "r2_added_by_position": 0.053,
+   "r2_position_shuffled_mean": 0.046,
+   "position_p": 0.3357,
+   "binomial_noise_share": 0.602
+  },
+  "qok-": {
+   "count": 2412,
+   "rate": 0.0861244019138756,
+   "r2_language": 0.331,
+   "r2_section_language": 0.684,
+   "r2_section_language_hand": 0.692,
+   "r2_added_by_position": 0.025,
+   "r2_position_shuffled_mean": 0.024,
+   "position_p": 0.3736,
+   "binomial_noise_share": 0.115
+  },
+  "-edy": {
+   "count": 3002,
+   "rate": 0.10719131614654002,
+   "r2_language": 0.608,
+   "r2_section_language": 0.791,
+   "r2_section_language_hand": 0.8,
+   "r2_added_by_position": 0.037,
+   "r2_position_shuffled_mean": 0.024,
+   "position_p": 0.1449,
+   "binomial_noise_share": 0.033
+  },
+  "-aiin": {
+   "count": 2924,
+   "rate": 0.1044061986717132,
+   "r2_language": 0.027,
+   "r2_section_language": 0.225,
+   "r2_section_language_hand": 0.278,
+   "r2_added_by_position": 0.018,
+   "r2_position_shuffled_mean": 0.039,
+   "position_p": 0.9021,
+   "binomial_noise_share": 0.236
+  },
+  "ch-": {
+   "count": 4487,
+   "rate": 0.1602156680711276,
+   "r2_language": 0.121,
+   "r2_section_language": 0.211,
+   "r2_section_language_hand": 0.246,
+   "r2_added_by_position": 0.033,
+   "r2_position_shuffled_mean": 0.034,
+   "position_p": 0.4705,
+   "binomial_noise_share": 0.191
+  }
+ },
+ "trend_groups": {
+  "astronomical unknown hand 4": 2,
+  "balneological B hand 2": 16,
+  "cosmological B hand 2": 3,
+  "cosmological B hand 4": 1,
+  "cosmological unknown hand 4": 3,
+  "herbal A hand 1": 85,
+  "herbal B hand 2": 18,
+  "herbal B hand 3": 6,
+  "herbal B hand 5": 4,
+  "herbal unknown hand 3": 1,
+  "pharmaceutical A hand 1": 16,
+  "stars B hand 2": 1,
+  "stars B hand 3": 16,
+  "text A hand 1": 1,
+  "text B hand 2": 3,
+  "text B hand 5": 1
+ },
+ "trend_tests": 291,
+ "significant_trends": [],
+ "edges": {
+  "first": [
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "fachys",
+    "alternative": null,
+    "elsewhere": 0
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "ykal",
+    "alternative": null,
+    "elsewhere": 4
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "ar",
+    "alternative": null,
+    "elsewhere": 257
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "ataiin",
+    "alternative": null,
+    "elsewhere": 0
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "shol",
+    "alternative": null,
+    "elsewhere": 147
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "shory",
+    "alternative": null,
+    "elsewhere": 4
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "cthres",
+    "alternative": "otores",
+    "elsewhere": 0,
+    "elsewhere_alternative": 0
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "y",
+    "alternative": null,
+    "elsewhere": 196
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "kor",
+    "alternative": null,
+    "elsewhere": 20
+   },
+   {
+    "locus": "f1r.1",
+    "kind": "P",
+    "word": "sholdy",
+    "alternative": null,
+    "elsewhere": 7
+   },
+   {
+    "locus": "f1r.2",
+    "kind": "P",
+    "word": "sory",
+    "alternative": null,
+    "elsewhere": 0
+   },
+   {
+    "locus": "f1r.2",
+    "kind": "P",
+    "word": "ckhar",
+    "alternative": null,
+    "elsewhere": 1
+   }
+  ],
+  "last_paragraph_text": [
+   {
+    "locus": "f116r.49",
+    "kind": "P",
+    "word": "qor",
+    "alternative": null,
+    "elsewhere": 14
+   },
+   {
+    "locus": "f116r.49",
+    "kind": "P",
+    "word": "arom",
+    "alternative": null,
+    "elsewhere": 0
+   },
+   {
+    "locus": "f116r.49",
+    "kind": "P",
+    "word": "ol",
+    "alternative": null,
+    "elsewhere": 431
+   },
+   {
+    "locus": "f116r.49",
+    "kind": "P",
+    "word": "lkan",
+    "alternative": null,
+    "elsewhere": 0
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "sodal",
+    "alternative": null,
+    "elsewhere": 1
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "ch",
+    "alternative": null,
+    "elsewhere": 5
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "al",
+    "alternative": null,
+    "elsewhere": 150
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "chcthy",
+    "alternative": null,
+    "elsewhere": 64
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "chckhy",
+    "alternative": null,
+    "elsewhere": 107
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "qol",
+    "alternative": null,
+    "elsewhere": 108
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "ain",
+    "alternative": null,
+    "elsewhere": 67
+   },
+   {
+    "locus": "f116r.50",
+    "kind": "P",
+    "word": "ary",
+    "alternative": null,
+    "elsewhere": 12
+   }
+  ],
+  "f116v": [
+   {
+    "locus": "f116v.1",
+    "kind": "L",
+    "word": "oror",
+    "alternative": null,
+    "elsewhere": 5
+   },
+   {
+    "locus": "f116v.1",
+    "kind": "L",
+    "word": "sheey",
+    "alternative": null,
+    "elsewhere": 109
+   }
+  ],
+  "f116v_raw": [
+   {
+    "locus": "f116v.1",
+    "raw": "oror.sheey<!valsch vbren so nim gaf mich o>"
+   }
+  ],
+  "f1r_paragraph_ends": [
+   {
+    "locus": "f1r.6",
+    "raw": "ydaraishy<$>"
+   },
+   {
+    "locus": "f1r.10",
+    "raw": "dain.os.teody<$>"
+   },
+   {
+    "locus": "f1r.21",
+    "raw": "otol.daiiin<$>"
+   },
+   {
+    "locus": "f1r.28",
+    "raw": "dchaiin<$>"
+   }
+  ]
+ }
+}
