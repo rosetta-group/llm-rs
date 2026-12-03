@@ -1298,3 +1298,15 @@ simulations redrawn in the reserved shapes and gates applied per block.
   their line lengths read. Eleven reserved pages are unread.
 
 [Report](experiments/mechanism-tournament-v4/REPORT.md).
+
+## 2026-12-03: Line-edge words, exploratory
+
+Which words depend on line position, and do they occur elsewhere? Non-reserved pages only.
+
+- Few words are tied to an edge (A 6 start / 7 end, B 20 / 16), and almost all also occur mid-line.
+- The position effect is in letters: Currier B line starts begin with s/d/y/t/p 62% of the time
+  against 12% mid-line; line ends finish in -m 18% against 0.6%.
+- Edge words look like mid-line words with one letter more, but mid-line words of the same shape
+  do too (89% both), so added edge letters are not shown.
+
+[Report](experiments/line-edges/REPORT.md).

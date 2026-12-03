@@ -1,0 +1,1324 @@
+{
+ "A": {
+  "tokens": {
+   "paragraph_first": 203,
+   "middle": 7009,
+   "last": 1328,
+   "first": 1133
+  },
+  "words": {
+   "first": {
+    "base_rate": 0.1392,
+    "tested": 180,
+    "tied": 6,
+    "tied_share_of_edge_tokens": 0.048,
+    "share_of_their_tokens_elsewhere": 0.325,
+    "only_at_edge": [
+     "ychor"
+    ],
+    "stem_found_in_middle": 1.0,
+    "stem_baseline": 0.543,
+    "rows": [
+     {
+      "word": "ychor",
+      "at_edge": 13,
+      "middle": 0,
+      "elsewhere": 0,
+      "edge_share": 1.0,
+      "stem": "chor",
+      "stem_in_middle": 146,
+      "p": 7.336426208454548e-12
+     },
+     {
+      "word": "dchor",
+      "at_edge": 10,
+      "middle": 10,
+      "elsewhere": 11,
+      "edge_share": 0.5,
+      "stem": "chor",
+      "stem_in_middle": 146,
+      "p": 0.0001311577010335614
+     },
+     {
+      "word": "tol",
+      "at_edge": 9,
+      "middle": 6,
+      "elsewhere": 7,
+      "edge_share": 0.6,
+      "stem": "ol",
+      "stem_in_middle": 82,
+      "p": 4.4016415874409345e-05
+     },
+     {
+      "word": "qotchor",
+      "at_edge": 8,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.8,
+      "stem": "otchor",
+      "stem_in_middle": 7,
+      "p": 4.859855868163456e-06
+     },
+     {
+      "word": "qotor",
+      "at_edge": 7,
+      "middle": 4,
+      "elsewhere": 5,
+      "edge_share": 0.636,
+      "stem": "otor",
+      "stem_in_middle": 7,
+      "p": 0.00019873040569369892
+     },
+     {
+      "word": "ychol",
+      "at_edge": 7,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.875,
+      "stem": "chol",
+      "stem_in_middle": 233,
+      "p": 7.098957475234153e-06
+     }
+    ]
+   },
+   "last": {
+    "base_rate": 0.1593,
+    "tested": 176,
+    "tied": 7,
+    "tied_share_of_edge_tokens": 0.157,
+    "share_of_their_tokens_elsewhere": 0.711,
+    "only_at_edge": [],
+    "stem_found_in_middle": 0.857,
+    "stem_baseline": 0.574,
+    "rows": [
+     {
+      "word": "daiin",
+      "at_edge": 97,
+      "middle": 296,
+      "elsewhere": 350,
+      "edge_share": 0.247,
+      "stem": "daii",
+      "stem_in_middle": 0,
+      "p": 5.1610505639676495e-06
+     },
+     {
+      "word": "dy",
+      "at_edge": 41,
+      "middle": 66,
+      "elsewhere": 67,
+      "edge_share": 0.383,
+      "stem": "d",
+      "stem_in_middle": 24,
+      "p": 1.9744918601013435e-08
+     },
+     {
+      "word": "dar",
+      "at_edge": 25,
+      "middle": 52,
+      "elsewhere": 65,
+      "edge_share": 0.325,
+      "stem": "da",
+      "stem_in_middle": 4,
+      "p": 0.0002511644377390767
+     },
+     {
+      "word": "dam",
+      "at_edge": 20,
+      "middle": 18,
+      "elsewhere": 18,
+      "edge_share": 0.526,
+      "stem": "da",
+      "stem_in_middle": 4,
+      "p": 1.9449172722382177e-07
+     },
+     {
+      "word": "am",
+      "at_edge": 9,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.9,
+      "stem": "a",
+      "stem_in_middle": 1,
+      "p": 5.655777870512011e-07
+     },
+     {
+      "word": "dan",
+      "at_edge": 9,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.692,
+      "stem": "da",
+      "stem_in_middle": 4,
+      "p": 2.546483884978359e-05
+     },
+     {
+      "word": "sal",
+      "at_edge": 7,
+      "middle": 3,
+      "elsewhere": 6,
+      "edge_share": 0.7,
+      "stem": "sa",
+      "stem_in_middle": 1,
+      "p": 0.00019928864976830505
+     }
+    ]
+   }
+  }
+ },
+ "B": {
+  "tokens": {
+   "paragraph_first": 376,
+   "middle": 14129,
+   "last": 1901,
+   "first": 1561
+  },
+  "words": {
+   "first": {
+    "base_rate": 0.0995,
+    "tested": 292,
+    "tied": 20,
+    "tied_share_of_edge_tokens": 0.242,
+    "share_of_their_tokens_elsewhere": 0.569,
+    "only_at_edge": [
+     "ycheo"
+    ],
+    "stem_found_in_middle": 0.95,
+    "stem_baseline": 0.651,
+    "rows": [
+     {
+      "word": "daiin",
+      "at_edge": 73,
+      "middle": 147,
+      "elsewhere": 170,
+      "edge_share": 0.332,
+      "stem": "aiin",
+      "stem_in_middle": 271,
+      "p": 5.31713864371934e-21
+     },
+     {
+      "word": "y",
+      "at_edge": 38,
+      "middle": 65,
+      "elsewhere": 78,
+      "edge_share": 0.369,
+      "stem": "",
+      "stem_in_middle": 0,
+      "p": 2.5458176795098465e-13
+     },
+     {
+      "word": "saiin",
+      "at_edge": 35,
+      "middle": 25,
+      "elsewhere": 28,
+      "edge_share": 0.583,
+      "stem": "aiin",
+      "stem_in_middle": 271,
+      "p": 3.422005855000114e-20
+     },
+     {
+      "word": "dain",
+      "at_edge": 23,
+      "middle": 48,
+      "elsewhere": 54,
+      "edge_share": 0.324,
+      "stem": "ain",
+      "stem_in_middle": 61,
+      "p": 1.9684196068163256e-07
+     },
+     {
+      "word": "sol",
+      "at_edge": 23,
+      "middle": 16,
+      "elsewhere": 16,
+      "edge_share": 0.59,
+      "stem": "ol",
+      "stem_in_middle": 295,
+      "p": 6.763701213322434e-14
+     },
+     {
+      "word": "dshedy",
+      "at_edge": 22,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.957,
+      "stem": "shedy",
+      "stem_in_middle": 303,
+      "p": 1.859758674756748e-21
+     },
+     {
+      "word": "sain",
+      "at_edge": 22,
+      "middle": 10,
+      "elsewhere": 15,
+      "edge_share": 0.688,
+      "stem": "ain",
+      "stem_in_middle": 61,
+      "p": 2.12283384498156e-15
+     },
+     {
+      "word": "sar",
+      "at_edge": 21,
+      "middle": 17,
+      "elsewhere": 23,
+      "edge_share": 0.553,
+      "stem": "ar",
+      "stem_in_middle": 204,
+      "p": 4.7553193861890274e-12
+     },
+     {
+      "word": "dair",
+      "at_edge": 17,
+      "middle": 16,
+      "elsewhere": 17,
+      "edge_share": 0.515,
+      "stem": "air",
+      "stem_in_middle": 36,
+      "p": 2.215182588171032e-09
+     },
+     {
+      "word": "sor",
+      "at_edge": 16,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.8,
+      "stem": "or",
+      "stem_in_middle": 198,
+      "p": 3.0135442063517617e-13
+     },
+     {
+      "word": "tchedy",
+      "at_edge": 12,
+      "middle": 6,
+      "elsewhere": 13,
+      "edge_share": 0.667,
+      "stem": "chedy",
+      "stem_in_middle": 344,
+      "p": 9.804305248665622e-09
+     },
+     {
+      "word": "dchedy",
+      "at_edge": 11,
+      "middle": 6,
+      "elsewhere": 7,
+      "edge_share": 0.647,
+      "stem": "chedy",
+      "stem_in_middle": 344,
+      "p": 6.598398066775509e-08
+     },
+     {
+      "word": "ykaiin",
+      "at_edge": 11,
+      "middle": 20,
+      "elsewhere": 23,
+      "edge_share": 0.355,
+      "stem": "kaiin",
+      "stem_in_middle": 45,
+      "p": 0.00011994517073134069
+     },
+     {
+      "word": "tar",
+      "at_edge": 10,
+      "middle": 15,
+      "elsewhere": 20,
+      "edge_share": 0.4,
+      "stem": "ar",
+      "stem_in_middle": 204,
+      "p": 7.561386700463197e-05
+     },
+     {
+      "word": "ycheey",
+      "at_edge": 8,
+      "middle": 1,
+      "elsewhere": 3,
+      "edge_share": 0.889,
+      "stem": "cheey",
+      "stem_in_middle": 101,
+      "p": 7.875343601360658e-08
+     },
+     {
+      "word": "ycheo",
+      "at_edge": 8,
+      "middle": 0,
+      "elsewhere": 0,
+      "edge_share": 1.0,
+      "stem": "cheo",
+      "stem_in_middle": 25,
+      "p": 9.599302458425832e-09
+     },
+     {
+      "word": "dor",
+      "at_edge": 7,
+      "middle": 6,
+      "elsewhere": 9,
+      "edge_share": 0.538,
+      "stem": "or",
+      "stem_in_middle": 198,
+      "p": 9.607452990344594e-05
+     },
+     {
+      "word": "ychedy",
+      "at_edge": 7,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.636,
+      "stem": "chedy",
+      "stem_in_middle": 344,
+      "p": 2.2137794330935468e-05
+     },
+     {
+      "word": "tol",
+      "at_edge": 7,
+      "middle": 6,
+      "elsewhere": 9,
+      "edge_share": 0.538,
+      "stem": "ol",
+      "stem_in_middle": 295,
+      "p": 9.607452990344594e-05
+     },
+     {
+      "word": "qokshedy",
+      "at_edge": 6,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.6,
+      "stem": "okshedy",
+      "stem_in_middle": 4,
+      "p": 0.00014273617025934956
+     }
+    ]
+   },
+   "last": {
+    "base_rate": 0.1186,
+    "tested": 307,
+    "tied": 16,
+    "tied_share_of_edge_tokens": 0.129,
+    "share_of_their_tokens_elsewhere": 0.38,
+    "only_at_edge": [
+     "ary"
+    ],
+    "stem_found_in_middle": 0.688,
+    "stem_baseline": 0.43,
+    "rows": [
+     {
+      "word": "am",
+      "at_edge": 37,
+      "middle": 9,
+      "elsewhere": 9,
+      "edge_share": 0.804,
+      "stem": "a",
+      "stem_in_middle": 4,
+      "p": 2.0066478166493852e-26
+     },
+     {
+      "word": "oly",
+      "at_edge": 31,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.886,
+      "stem": "ol",
+      "stem_in_middle": 295,
+      "p": 6.346723236654083e-25
+     },
+     {
+      "word": "dy",
+      "at_edge": 25,
+      "middle": 70,
+      "elsewhere": 70,
+      "edge_share": 0.263,
+      "stem": "d",
+      "stem_in_middle": 2,
+      "p": 8.866163197971895e-05
+     },
+     {
+      "word": "dam",
+      "at_edge": 20,
+      "middle": 7,
+      "elsewhere": 7,
+      "edge_share": 0.741,
+      "stem": "da",
+      "stem_in_middle": 0,
+      "p": 1.1625246371896478e-13
+     },
+     {
+      "word": "qokam",
+      "at_edge": 16,
+      "middle": 3,
+      "elsewhere": 3,
+      "edge_share": 0.842,
+      "stem": "qoka",
+      "stem_in_middle": 2,
+      "p": 1.0398668511359895e-12
+     },
+     {
+      "word": "ldy",
+      "at_edge": 15,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.75,
+      "stem": "ld",
+      "stem_in_middle": 3,
+      "p": 1.1104932481693082e-10
+     },
+     {
+      "word": "otam",
+      "at_edge": 15,
+      "middle": 12,
+      "elsewhere": 13,
+      "edge_share": 0.556,
+      "stem": "ota",
+      "stem_in_middle": 2,
+      "p": 5.476305130783932e-08
+     },
+     {
+      "word": "lol",
+      "at_edge": 14,
+      "middle": 8,
+      "elsewhere": 12,
+      "edge_share": 0.636,
+      "stem": "lo",
+      "stem_in_middle": 8,
+      "p": 1.3640498764109118e-08
+     },
+     {
+      "word": "okam",
+      "at_edge": 12,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.706,
+      "stem": "oka",
+      "stem_in_middle": 0,
+      "p": 2.6839716675109157e-08
+     },
+     {
+      "word": "oldy",
+      "at_edge": 11,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.688,
+      "stem": "old",
+      "stem_in_middle": 0,
+      "p": 1.6046375293931732e-07
+     },
+     {
+      "word": "ary",
+      "at_edge": 10,
+      "middle": 0,
+      "elsewhere": 0,
+      "edge_share": 1.0,
+      "stem": "ar",
+      "stem_in_middle": 204,
+      "p": 5.501561157549734e-10
+     },
+     {
+      "word": "ory",
+      "at_edge": 8,
+      "middle": 3,
+      "elsewhere": 3,
+      "edge_share": 0.727,
+      "stem": "or",
+      "stem_in_middle": 198,
+      "p": 4.623461689992368e-06
+     },
+     {
+      "word": "ly",
+      "at_edge": 8,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.8,
+      "stem": "l",
+      "stem_in_middle": 106,
+      "p": 1.4090336306231526e-06
+     },
+     {
+      "word": "lo",
+      "at_edge": 8,
+      "middle": 8,
+      "elsewhere": 8,
+      "edge_share": 0.5,
+      "stem": "l",
+      "stem_in_middle": 106,
+      "p": 0.00020755603156941726
+     },
+     {
+      "word": "olkam",
+      "at_edge": 8,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.8,
+      "stem": "olka",
+      "stem_in_middle": 0,
+      "p": 1.4090336306231526e-06
+     },
+     {
+      "word": "qotam",
+      "at_edge": 7,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.778,
+      "stem": "qota",
+      "stem_in_middle": 0,
+      "p": 9.540640436255181e-06
+     }
+    ]
+   }
+  }
+ },
+ "all": {
+  "tokens": {
+   "paragraph_first": 579,
+   "middle": 21138,
+   "last": 3229,
+   "first": 2694
+  },
+  "words": {
+   "first": {
+    "base_rate": 0.113,
+    "tested": 440,
+    "tied": 42,
+    "tied_share_of_edge_tokens": 0.264,
+    "share_of_their_tokens_elsewhere": 0.656,
+    "only_at_edge": [
+     "ychor"
+    ],
+    "stem_found_in_middle": 0.952,
+    "stem_baseline": 0.633,
+    "rows": [
+     {
+      "word": "daiin",
+      "at_edge": 126,
+      "middle": 443,
+      "elsewhere": 564,
+      "edge_share": 0.221,
+      "stem": "aiin",
+      "stem_in_middle": 324,
+      "p": 1.38637397337085e-13
+     },
+     {
+      "word": "y",
+      "at_edge": 49,
+      "middle": 120,
+      "elsewhere": 145,
+      "edge_share": 0.29,
+      "stem": "",
+      "stem_in_middle": 0,
+      "p": 3.4213479302993485e-10
+     },
+     {
+      "word": "saiin",
+      "at_edge": 42,
+      "middle": 48,
+      "elsewhere": 55,
+      "edge_share": 0.467,
+      "stem": "aiin",
+      "stem_in_middle": 324,
+      "p": 5.392819135796758e-17
+     },
+     {
+      "word": "dain",
+      "at_edge": 35,
+      "middle": 103,
+      "elsewhere": 127,
+      "edge_share": 0.254,
+      "stem": "ain",
+      "stem_in_middle": 68,
+      "p": 3.307770333959968e-06
+     },
+     {
+      "word": "sol",
+      "at_edge": 30,
+      "middle": 25,
+      "elsewhere": 28,
+      "edge_share": 0.545,
+      "stem": "ol",
+      "stem_in_middle": 377,
+      "p": 6.7730621029233584e-15
+     },
+     {
+      "word": "sar",
+      "at_edge": 25,
+      "middle": 23,
+      "elsewhere": 32,
+      "edge_share": 0.521,
+      "stem": "ar",
+      "stem_in_middle": 223,
+      "p": 4.730294066811619e-12
+     },
+     {
+      "word": "sho",
+      "at_edge": 24,
+      "middle": 75,
+      "elsewhere": 75,
+      "edge_share": 0.242,
+      "stem": "ho",
+      "stem_in_middle": 0,
+      "p": 0.0002264167489855543
+     },
+     {
+      "word": "sain",
+      "at_edge": 23,
+      "middle": 12,
+      "elsewhere": 18,
+      "edge_share": 0.657,
+      "stem": "ain",
+      "stem_in_middle": 68,
+      "p": 3.5404246476662656e-14
+     },
+     {
+      "word": "sor",
+      "at_edge": 23,
+      "middle": 13,
+      "elsewhere": 16,
+      "edge_share": 0.639,
+      "stem": "or",
+      "stem_in_middle": 270,
+      "p": 8.744976147683895e-14
+     },
+     {
+      "word": "dshedy",
+      "at_edge": 22,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.957,
+      "stem": "shedy",
+      "stem_in_middle": 304,
+      "p": 3.042617411346029e-20
+     },
+     {
+      "word": "dair",
+      "at_edge": 21,
+      "middle": 47,
+      "elsewhere": 51,
+      "edge_share": 0.309,
+      "stem": "air",
+      "stem_in_middle": 40,
+      "p": 1.1949996100043654e-05
+     },
+     {
+      "word": "dor",
+      "at_edge": 17,
+      "middle": 35,
+      "elsewhere": 40,
+      "edge_share": 0.327,
+      "stem": "or",
+      "stem_in_middle": 270,
+      "p": 3.4934097352510745e-05
+     },
+     {
+      "word": "qotchy",
+      "at_edge": 16,
+      "middle": 35,
+      "elsewhere": 38,
+      "edge_share": 0.314,
+      "stem": "otchy",
+      "stem_in_middle": 28,
+      "p": 0.00010287150111161997
+     },
+     {
+      "word": "tol",
+      "at_edge": 16,
+      "middle": 12,
+      "elsewhere": 16,
+      "edge_share": 0.571,
+      "stem": "ol",
+      "stem_in_middle": 377,
+      "p": 5.626143567842778e-09
+     },
+     {
+      "word": "ychor",
+      "at_edge": 15,
+      "middle": 0,
+      "elsewhere": 0,
+      "edge_share": 1.0,
+      "stem": "chor",
+      "stem_in_middle": 169,
+      "p": 6.288636871091173e-15
+     },
+     {
+      "word": "ycheey",
+      "at_edge": 14,
+      "middle": 1,
+      "elsewhere": 3,
+      "edge_share": 0.933,
+      "stem": "cheey",
+      "stem_in_middle": 138,
+      "p": 7.464289830911615e-13
+     },
+     {
+      "word": "tchedy",
+      "at_edge": 12,
+      "middle": 6,
+      "elsewhere": 13,
+      "edge_share": 0.667,
+      "stem": "chedy",
+      "stem_in_middle": 345,
+      "p": 4.1772954030651957e-08
+     },
+     {
+      "word": "tar",
+      "at_edge": 12,
+      "middle": 16,
+      "elsewhere": 21,
+      "edge_share": 0.429,
+      "stem": "ar",
+      "stem_in_middle": 223,
+      "p": 2.294967488006174e-05
+     },
+     {
+      "word": "soiin",
+      "at_edge": 11,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.688,
+      "stem": "oiin",
+      "stem_in_middle": 24,
+      "p": 9.744521740224404e-08
+     },
+     {
+      "word": "dchedy",
+      "at_edge": 11,
+      "middle": 6,
+      "elsewhere": 7,
+      "edge_share": 0.647,
+      "stem": "chedy",
+      "stem_in_middle": 345,
+      "p": 2.4760464275143974e-07
+     },
+     {
+      "word": "dchor",
+      "at_edge": 10,
+      "middle": 10,
+      "elsewhere": 11,
+      "edge_share": 0.5,
+      "stem": "chor",
+      "stem_in_middle": 169,
+      "p": 2.1392434370052464e-05
+     },
+     {
+      "word": "ycheo",
+      "at_edge": 9,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.9,
+      "stem": "cheo",
+      "stem_in_middle": 49,
+      "p": 2.7073059915201837e-08
+     },
+     {
+      "word": "oaiin",
+      "at_edge": 9,
+      "middle": 7,
+      "elsewhere": 8,
+      "edge_share": 0.562,
+      "stem": "aiin",
+      "stem_in_middle": 324,
+      "p": 1.6315429270832194e-05
+     },
+     {
+      "word": "dshor",
+      "at_edge": 8,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.667,
+      "stem": "shor",
+      "stem_in_middle": 67,
+      "p": 8.648767167095308e-06
+     },
+     {
+      "word": "dchey",
+      "at_edge": 8,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.615,
+      "stem": "chey",
+      "stem_in_middle": 240,
+      "p": 2.024025030592949e-05
+     },
+     {
+      "word": "ychol",
+      "at_edge": 8,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.889,
+      "stem": "chol",
+      "stem_in_middle": 304,
+      "p": 2.1584877566886673e-07
+     },
+     {
+      "word": "ychey",
+      "at_edge": 8,
+      "middle": 4,
+      "elsewhere": 5,
+      "edge_share": 0.667,
+      "stem": "chey",
+      "stem_in_middle": 240,
+      "p": 8.648767167095308e-06
+     },
+     {
+      "word": "tor",
+      "at_edge": 8,
+      "middle": 10,
+      "elsewhere": 12,
+      "edge_share": 0.444,
+      "stem": "or",
+      "stem_in_middle": 270,
+      "p": 0.00040761510738727475
+     },
+     {
+      "word": "dcheey",
+      "at_edge": 8,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.889,
+      "stem": "cheey",
+      "stem_in_middle": 138,
+      "p": 2.1584877566886673e-07
+     },
+     {
+      "word": "qotor",
+      "at_edge": 8,
+      "middle": 12,
+      "elsewhere": 13,
+      "edge_share": 0.4,
+      "stem": "otor",
+      "stem_in_middle": 22,
+      "p": 0.0009528541336908995
+     },
+     {
+      "word": "qotchor",
+      "at_edge": 8,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.8,
+      "stem": "otchor",
+      "stem_in_middle": 8,
+      "p": 9.709516386835276e-07
+     },
+     {
+      "word": "ycheol",
+      "at_edge": 8,
+      "middle": 1,
+      "elsewhere": 2,
+      "edge_share": 0.889,
+      "stem": "cheol",
+      "stem_in_middle": 125,
+      "p": 2.1584877566886673e-07
+     },
+     {
+      "word": "ysheey",
+      "at_edge": 7,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.875,
+      "stem": "sheey",
+      "stem_in_middle": 103,
+      "p": 1.700267766955301e-06
+     },
+     {
+      "word": "oain",
+      "at_edge": 7,
+      "middle": 3,
+      "elsewhere": 3,
+      "edge_share": 0.7,
+      "stem": "ain",
+      "stem_in_middle": 68,
+      "p": 2.07202269645978e-05
+     },
+     {
+      "word": "ydaiin",
+      "at_edge": 7,
+      "middle": 4,
+      "elsewhere": 7,
+      "edge_share": 0.636,
+      "stem": "daiin",
+      "stem_in_middle": 443,
+      "p": 5.1374612589747266e-05
+     },
+     {
+      "word": "dsheol",
+      "at_edge": 7,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.875,
+      "stem": "sheol",
+      "stem_in_middle": 85,
+      "p": 1.700267766955301e-06
+     },
+     {
+      "word": "yshey",
+      "at_edge": 7,
+      "middle": 1,
+      "elsewhere": 2,
+      "edge_share": 0.875,
+      "stem": "shey",
+      "stem_in_middle": 205,
+      "p": 1.700267766955301e-06
+     },
+     {
+      "word": "ychedy",
+      "at_edge": 7,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.636,
+      "stem": "chedy",
+      "stem_in_middle": 345,
+      "p": 5.1374612589747266e-05
+     },
+     {
+      "word": "dshey",
+      "at_edge": 7,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.636,
+      "stem": "shey",
+      "stem_in_middle": 205,
+      "p": 5.1374612589747266e-05
+     },
+     {
+      "word": "qokshedy",
+      "at_edge": 6,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.6,
+      "stem": "okshedy",
+      "stem_in_middle": 4,
+      "p": 0.00029189889000043963
+     },
+     {
+      "word": "oees",
+      "at_edge": 6,
+      "middle": 3,
+      "elsewhere": 3,
+      "edge_share": 0.667,
+      "stem": "ees",
+      "stem_in_middle": 1,
+      "p": 0.0001291916921789344
+     },
+     {
+      "word": "qokchor",
+      "at_edge": 5,
+      "middle": 3,
+      "elsewhere": 3,
+      "edge_share": 0.625,
+      "stem": "okchor",
+      "stem_in_middle": 9,
+      "p": 0.0007689075939329753
+     }
+    ]
+   },
+   "last": {
+    "base_rate": 0.1325,
+    "tested": 447,
+    "tied": 30,
+    "tied_share_of_edge_tokens": 0.183,
+    "share_of_their_tokens_elsewhere": 0.633,
+    "only_at_edge": [
+     "ram"
+    ],
+    "stem_found_in_middle": 0.767,
+    "stem_baseline": 0.499,
+    "rows": [
+     {
+      "word": "daiin",
+      "at_edge": 120,
+      "middle": 443,
+      "elsewhere": 570,
+      "edge_share": 0.213,
+      "stem": "daii",
+      "stem_in_middle": 0,
+      "p": 9.155449815488252e-08
+     },
+     {
+      "word": "dy",
+      "at_edge": 66,
+      "middle": 136,
+      "elsewhere": 137,
+      "edge_share": 0.327,
+      "stem": "d",
+      "stem_in_middle": 26,
+      "p": 1.0932239377232708e-12
+     },
+     {
+      "word": "am",
+      "at_edge": 46,
+      "middle": 10,
+      "elsewhere": 10,
+      "edge_share": 0.821,
+      "stem": "a",
+      "stem_in_middle": 5,
+      "p": 3.738364254989631e-31
+     },
+     {
+      "word": "dam",
+      "at_edge": 40,
+      "middle": 25,
+      "elsewhere": 25,
+      "edge_share": 0.615,
+      "stem": "da",
+      "stem_in_middle": 4,
+      "p": 1.5973646630570615e-19
+     },
+     {
+      "word": "dal",
+      "at_edge": 38,
+      "middle": 127,
+      "elsewhere": 130,
+      "edge_share": 0.23,
+      "stem": "da",
+      "stem_in_middle": 4,
+      "p": 0.0004257283602466961
+     },
+     {
+      "word": "oly",
+      "at_edge": 33,
+      "middle": 8,
+      "elsewhere": 8,
+      "edge_share": 0.805,
+      "stem": "ol",
+      "stem_in_middle": 377,
+      "p": 3.442728024046855e-22
+     },
+     {
+      "word": "qokam",
+      "at_edge": 18,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.818,
+      "stem": "qoka",
+      "stem_in_middle": 2,
+      "p": 6.793767221304961e-13
+     },
+     {
+      "word": "otam",
+      "at_edge": 18,
+      "middle": 15,
+      "elsewhere": 16,
+      "edge_share": 0.545,
+      "stem": "ota",
+      "stem_in_middle": 2,
+      "p": 2.2155847532046313e-08
+     },
+     {
+      "word": "ldy",
+      "at_edge": 16,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.762,
+      "stem": "ld",
+      "stem_in_middle": 3,
+      "p": 9.458964117286029e-11
+     },
+     {
+      "word": "sy",
+      "at_edge": 15,
+      "middle": 15,
+      "elsewhere": 16,
+      "edge_share": 0.5,
+      "stem": "s",
+      "stem_in_middle": 220,
+      "p": 1.459875580189273e-06
+     },
+     {
+      "word": "okam",
+      "at_edge": 14,
+      "middle": 6,
+      "elsewhere": 6,
+      "edge_share": 0.7,
+      "stem": "oka",
+      "stem_in_middle": 0,
+      "p": 9.050492765538046e-09
+     },
+     {
+      "word": "lol",
+      "at_edge": 14,
+      "middle": 10,
+      "elsewhere": 14,
+      "edge_share": 0.583,
+      "stem": "lo",
+      "stem_in_middle": 8,
+      "p": 2.70826458687454e-07
+     },
+     {
+      "word": "oldy",
+      "at_edge": 12,
+      "middle": 10,
+      "elsewhere": 11,
+      "edge_share": 0.545,
+      "stem": "old",
+      "stem_in_middle": 1,
+      "p": 5.171006718251069e-06
+     },
+     {
+      "word": "ary",
+      "at_edge": 11,
+      "middle": 1,
+      "elsewhere": 1,
+      "edge_share": 0.917,
+      "stem": "ar",
+      "stem_in_middle": 223,
+      "p": 2.332719293443368e-09
+     },
+     {
+      "word": "om",
+      "at_edge": 11,
+      "middle": 4,
+      "elsewhere": 5,
+      "edge_share": 0.733,
+      "stem": "o",
+      "stem_in_middle": 97,
+      "p": 1.8006638335546837e-07
+     },
+     {
+      "word": "dan",
+      "at_edge": 10,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.714,
+      "stem": "da",
+      "stem_in_middle": 4,
+      "p": 1.0011796064356703e-06
+     },
+     {
+      "word": "lo",
+      "at_edge": 9,
+      "middle": 8,
+      "elsewhere": 8,
+      "edge_share": 0.529,
+      "stem": "l",
+      "stem_in_middle": 132,
+      "p": 0.00011150340024162015
+     },
+     {
+      "word": "ly",
+      "at_edge": 8,
+      "middle": 3,
+      "elsewhere": 3,
+      "edge_share": 0.727,
+      "stem": "l",
+      "stem_in_middle": 132,
+      "p": 1.0779981155844448e-05
+     },
+     {
+      "word": "dary",
+      "at_edge": 8,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.615,
+      "stem": "dar",
+      "stem_in_middle": 179,
+      "p": 6.554668191738168e-05
+     },
+     {
+      "word": "qotam",
+      "at_edge": 8,
+      "middle": 3,
+      "elsewhere": 3,
+      "edge_share": 0.727,
+      "stem": "qota",
+      "stem_in_middle": 0,
+      "p": 1.0779981155844448e-05
+     },
+     {
+      "word": "ram",
+      "at_edge": 8,
+      "middle": 0,
+      "elsewhere": 0,
+      "edge_share": 1.0,
+      "stem": "ra",
+      "stem_in_middle": 0,
+      "p": 9.508846873310493e-08
+     },
+     {
+      "word": "ols",
+      "at_edge": 8,
+      "middle": 7,
+      "elsewhere": 7,
+      "edge_share": 0.533,
+      "stem": "ol",
+      "stem_in_middle": 377,
+      "p": 0.000255728324740435
+     },
+     {
+      "word": "daly",
+      "at_edge": 8,
+      "middle": 7,
+      "elsewhere": 8,
+      "edge_share": 0.533,
+      "stem": "dal",
+      "stem_in_middle": 127,
+      "p": 0.000255728324740435
+     },
+     {
+      "word": "ory",
+      "at_edge": 8,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.615,
+      "stem": "or",
+      "stem_in_middle": 270,
+      "p": 6.554668191738168e-05
+     },
+     {
+      "word": "ry",
+      "at_edge": 8,
+      "middle": 1,
+      "elsewhere": 2,
+      "edge_share": 0.889,
+      "stem": "r",
+      "stem_in_middle": 103,
+      "p": 7.549908127493123e-07
+     },
+     {
+      "word": "olkam",
+      "at_edge": 8,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.8,
+      "stem": "olka",
+      "stem_in_middle": 0,
+      "p": 3.331039192326848e-06
+     },
+     {
+      "word": "cham",
+      "at_edge": 7,
+      "middle": 5,
+      "elsewhere": 5,
+      "edge_share": 0.583,
+      "stem": "cha",
+      "stem_in_middle": 2,
+      "p": 0.0003077377013358828
+     },
+     {
+      "word": "g",
+      "at_edge": 7,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.778,
+      "stem": "",
+      "stem_in_middle": 0,
+      "p": 2.019462254553522e-05
+     },
+     {
+      "word": "chory",
+      "at_edge": 7,
+      "middle": 4,
+      "elsewhere": 4,
+      "edge_share": 0.636,
+      "stem": "chor",
+      "stem_in_middle": 169,
+      "p": 0.00014487823816058176
+     },
+     {
+      "word": "ytam",
+      "at_edge": 7,
+      "middle": 2,
+      "elsewhere": 2,
+      "edge_share": 0.778,
+      "stem": "yta",
+      "stem_in_middle": 0,
+      "p": 2.019462254553522e-05
+     }
+    ]
+   }
+  }
+ }
+}
