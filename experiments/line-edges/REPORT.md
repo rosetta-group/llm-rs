@@ -40,3 +40,37 @@ vocabulary. This fits round three's edge marks, which add a letter at the edge, 
 scribe choosing among existing forms by their shape. These counts cannot tell the two apart.
 It also fits a text where line breaks are part of the encoding, so a line is not a free-running
 stretch of a sentence.
+
+## Follow-up: what line-final -m stands in for
+
+Same day, same pages, also exploratory. Code: `experiments/line_final_m.py`; numbers:
+[final-m.json](final-m.json). Words ending in a + m, l, r, n, in, iin or iiin were split into stem
+and ending (`otam` = `ot` + `am`). The last word of each line of three or more words was compared
+with the middle words.
+
+Line-final a-words in Currier B, against what the mid-line mix of endings predicts:
+
+| Ending | Mid-line | At line end | Expected at line end | Change |
+|---|---:|---:|---:|---:|
+| -am | 69 | 287 | 11 | +276 |
+| -ar | 1,233 | 85 | 192 | −107 |
+| -aiin | 1,389 | 120 | 216 | −96 |
+| -ain | 866 | 79 | 135 | −56 |
+| -al | 831 | 107 | 129 | −22 |
+
+1. **-am does not replace one ending.** At the line end it takes tokens from all four common
+   endings, roughly in proportion to their mid-line frequency. -ar loses a little more than its
+   share (38% of the loss against 28% of the mid-line tokens), -al much less (8% against 19%).
+   Currier A shows the same pattern at a smaller size: -am +61, -aiin −44, -ar −27, -al −6.
+2. **Its stems are not a random draw of mid-line stems.** The stem mix of line-final -am words
+   differs from the mid-line mix more than same-size random draws do (Currier B p < 0.001,
+   Currier A p = 0.015). Bare `am` (37) and `dam` (20) lead in B. Other line-final a-words also
+   differ from the middle, but less (distance 0.36 against 0.42).
+3. **The stems are not shorter.** Mean stem length is 2.6 letters for line-final -am, 2.3 for
+   other line-final a-words and 2.2 mid-line in Currier B. A line-filling short form does not
+   explain it.
+
+**Reading.** -m behaves like a line-end variant open to most a-words, not a one-for-one swap of
+one ending. That matches round three's edge marks and a rule tied to line position, and it is
+hard to square with ordinary word inflection, where the ending would carry grammar and would
+not follow the line break.

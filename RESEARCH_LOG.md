@@ -1310,3 +1310,8 @@ Which words depend on line position, and do they occur elsewhere? Non-reserved p
   do too (89% both), so added edge letters are not shown.
 
 [Report](experiments/line-edges/REPORT.md).
+
+Follow-up, same day: line-final -am takes tokens from -ar, -aiin, -ain and -al roughly in
+proportion to their mid-line frequency (Currier B: +276 against −107, −96, −56, −22), so it is a
+line-end variant open to most a-words, not a swap for one ending. Its stems differ from the
+mid-line mix (B p < 0.001, A p = 0.015) and are not shorter. [Report](experiments/line-edges/REPORT.md).
