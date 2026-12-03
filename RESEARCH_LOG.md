@@ -1315,3 +1315,31 @@ Follow-up, same day: line-final -am takes tokens from -ar, -aiin, -ain and -al r
 proportion to their mid-line frequency (Currier B: +276 against −107, −96, −56, −22), so it is a
 line-end variant open to most a-words, not a swap for one ending. Its stems differ from the
 mid-line mix (B p < 0.001, A p = 0.015) and are not shorter. [Report](experiments/line-edges/REPORT.md).
+
+## 2026-12-03: Image words, exploratory
+
+Do pages with each type of image use words in excess, and do pages without images? Non-reserved
+pages, paragraph text only; log-odds with an informative prior, block-level permutation, FDR 5%.
+
+- No word marks the 4 Currier B text-only pages (930 words), within B or pooled.
+- Inside one language each illustrated section has 5–44 excess words; shuffled labels in the same
+  language give about 0. Balneological B keeps 10 inside hand 2 (`qol`, `qokal`, `qokeedy`, `shedy`).
+- Pooled lists are partly language: shuffling within language alone gives 29 of the 93 herbal words.
+- Sections still travel with quire and position, so these are section words, not image meanings.
+
+[Report](experiments/image-words/REPORT.md).
+
+## 2026-12-03: Word frequency along the pages, exploratory
+
+Does word frequency drift with page number, and what are the first and last words? Folio order
+(current binding), non-reserved pages only, reserved pages kept as gaps.
+
+- Rates change in steps at section and language boundaries. Section, language and hand explain
+  12–80% of a word's page-to-page variance (`-edy` words 80%, counting noise 3%).
+- No steady drift inside a section: 0 of 291 within-section rank trends pass FDR 5%; a
+  within-section line beats shuffled order for 1 of 34 words (`chor`, falling along herbal A).
+- First words (f1r.1): `fachys ykal ar ataiin shol shory cthres y kor sholdy`; `fachys`, `ataiin`,
+  `cthres` occur nowhere else. Last paragraph words (f116r.50): `sodal ch al chcthy chckhy qol ain
+  ary`. f116v holds only `oror sheey` in Voynich script, plus marginalia.
+
+[Report](experiments/page-order/REPORT.md).
